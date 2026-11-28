@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0.0",
   "country": "AU",
-  "generated_at": "2026-11-27T23:56:40.184749+00:00",
-  "report_day": "2026-11-28",
-  "previous_count": 2956,
+  "generated_at": "2026-11-28T22:25:06.059380+00:00",
+  "report_day": "2026-11-29",
+  "previous_count": 2957,
   "current_count": 2957,
-  "added_count": 1,
+  "added_count": 0,
   "removed_count": 0,
-  "changed_count": 9,
+  "changed_count": 1,
   "broken_link_count": 1,
   "link_check": {
     "ok": 296,
@@ -16,103 +16,15 @@
     "skipped": false
   },
   "stale_sources": [],
-  "added": [
-    {
-      "id": "aa:au:272219",
-      "fellowship": "AA",
-      "name": "Steppingstones Saturday",
-      "format": "in_person",
-      "state": "NSW"
-    }
-  ],
+  "added": [],
   "removed": [],
   "changed": [
     {
-      "id": "aa:au:252862",
+      "id": "aa:au:254893",
       "fellowship": "AA",
-      "name": "Hornsby Steps and Traditions Wednesday",
-      "format": "in_person",
-      "state": "NSW",
-      "fields": [
-        "notes"
-      ]
-    },
-    {
-      "id": "aa:au:253866",
-      "fellowship": "AA",
-      "name": "Beechworth ID Thursday",
+      "name": "Ballarat Serenity Saturday",
       "format": "in_person",
       "state": "VIC",
-      "fields": [
-        "notes"
-      ]
-    },
-    {
-      "id": "aa:au:253974",
-      "fellowship": "AA",
-      "name": "Bundoora Friday",
-      "format": "in_person",
-      "state": "VIC",
-      "fields": [
-        "notes"
-      ]
-    },
-    {
-      "id": "aa:au:254019",
-      "fellowship": "AA",
-      "name": "Perth Men's AA Friday",
-      "format": "online",
-      "state": "WA",
-      "fields": [
-        "schedule"
-      ]
-    },
-    {
-      "id": "aa:au:259187",
-      "fellowship": "AA",
-      "name": "Women's Spiritual Concepts and Daily Reflections Wednesday",
-      "format": "in_person",
-      "state": "VIC",
-      "fields": [
-        "notes"
-      ]
-    },
-    {
-      "id": "aa:au:265523",
-      "fellowship": "AA",
-      "name": "Midweek Medicine Frankston Wednesday",
-      "format": "in_person",
-      "state": "VIC",
-      "fields": [
-        "notes"
-      ]
-    },
-    {
-      "id": "aa:au:271001",
-      "fellowship": "AA",
-      "name": "Sutherland Women's Unity Sunday",
-      "format": "in_person",
-      "state": "NSW",
-      "fields": [
-        "notes"
-      ]
-    },
-    {
-      "id": "aa:au:271051",
-      "fellowship": "AA",
-      "name": "Fillyship Friday",
-      "format": "online",
-      "state": "NSW",
-      "fields": [
-        "notes"
-      ]
-    },
-    {
-      "id": "aa:au:271200",
-      "fellowship": "AA",
-      "name": "Inner Freedom Wednesday",
-      "format": "in_person",
-      "state": "NSW",
       "fields": [
         "notes"
       ]
