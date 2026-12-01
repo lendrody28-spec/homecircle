@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0.0",
   "country": "AU",
-  "generated_at": "2026-11-29T22:34:02.692542+00:00",
-  "report_day": "2026-11-30",
+  "generated_at": "2026-12-01T06:34:20.140629+00:00",
+  "report_day": "2026-12-01",
   "previous_count": 2957,
-  "current_count": 2957,
-  "added_count": 0,
-  "removed_count": 0,
-  "changed_count": 4,
+  "current_count": 2954,
+  "added_count": 1,
+  "removed_count": 4,
+  "changed_count": 3,
   "broken_link_count": 1,
   "link_check": {
     "ok": 296,
@@ -16,33 +16,50 @@
     "skipped": false
   },
   "stale_sources": [],
-  "added": [],
-  "removed": [],
+  "added": [
+    {
+      "id": "aa:au:272221",
+      "fellowship": "AA",
+      "name": "Centenary Lakes Sunday",
+      "format": "in_person",
+      "state": "QLD"
+    }
+  ],
+  "removed": [
+    {
+      "id": "aa:au:255392",
+      "fellowship": "AA",
+      "name": "Cairns Edge Hill ID Sunday",
+      "format": "in_person",
+      "state": "QLD"
+    },
+    {
+      "id": "aa:au:256759",
+      "fellowship": "AA",
+      "name": "Toowoomba - ‘Yakka Gully’ - Tuesday",
+      "format": "online",
+      "state": "QLD"
+    },
+    {
+      "id": "aa:au:256761",
+      "fellowship": "AA",
+      "name": "Toowoomba - ‘Yakka Gully’ - Thursday",
+      "format": "online",
+      "state": "QLD"
+    },
+    {
+      "id": "aa:au:269365",
+      "fellowship": "AA",
+      "name": "Buddina Mystery Daily Reflections Wednesday",
+      "format": "in_person",
+      "state": "QLD"
+    }
+  ],
   "changed": [
     {
-      "id": "aa:au:254942",
+      "id": "aa:au:252982",
       "fellowship": "AA",
-      "name": "Heathmont Saturday",
-      "format": "in_person",
-      "state": "VIC",
-      "fields": [
-        "notes"
-      ]
-    },
-    {
-      "id": "aa:au:255352",
-      "fellowship": "AA",
-      "name": "Bunbury Sunday Morning ID",
-      "format": "in_person",
-      "state": "WA",
-      "fields": [
-        "name"
-      ]
-    },
-    {
-      "id": "aa:au:265199",
-      "fellowship": "AA",
-      "name": "Byron Bay Womens Recovery Saturday",
+      "name": "Woollahra Paddington Wednesday",
       "format": "in_person",
       "state": "NSW",
       "fields": [
@@ -50,13 +67,24 @@
       ]
     },
     {
-      "id": "aa:au:270360",
+      "id": "aa:au:253561",
       "fellowship": "AA",
-      "name": "Saturday Night Desperados ID",
+      "name": "Paddington Shy Sharers Thursday",
       "format": "in_person",
-      "state": "VIC",
+      "state": "NSW",
       "fields": [
         "notes"
+      ]
+    },
+    {
+      "id": "aa:au:268396",
+      "fellowship": "AA",
+      "name": "International Three Legacies Friday",
+      "format": "online",
+      "state": "NSW",
+      "fields": [
+        "schedule",
+        "location"
       ]
     }
   ],
