@@ -1,16 +1,16 @@
 {
   "schema_version": "1.0.0",
   "country": "AU",
-  "generated_at": "2026-12-01T06:34:20.140629+00:00",
-  "report_day": "2026-12-01",
-  "previous_count": 2957,
-  "current_count": 2954,
+  "generated_at": "2026-12-02T13:40:34.536859+00:00",
+  "report_day": "2026-12-02",
+  "previous_count": 2954,
+  "current_count": 2955,
   "added_count": 1,
-  "removed_count": 4,
-  "changed_count": 3,
+  "removed_count": 0,
+  "changed_count": 6,
   "broken_link_count": 1,
   "link_check": {
-    "ok": 296,
+    "ok": 297,
     "broken": 1,
     "blocked_by_host": 22,
     "skipped": false
@@ -18,48 +18,39 @@
   "stale_sources": [],
   "added": [
     {
-      "id": "aa:au:272221",
-      "fellowship": "AA",
-      "name": "Centenary Lakes Sunday",
-      "format": "in_person",
-      "state": "QLD"
+      "id": "na:au:4043",
+      "fellowship": "NA",
+      "name": "South Coast Wednesday Women's",
+      "format": "online",
+      "state": null
     }
   ],
-  "removed": [
-    {
-      "id": "aa:au:255392",
-      "fellowship": "AA",
-      "name": "Cairns Edge Hill ID Sunday",
-      "format": "in_person",
-      "state": "QLD"
-    },
-    {
-      "id": "aa:au:256759",
-      "fellowship": "AA",
-      "name": "Toowoomba - ‘Yakka Gully’ - Tuesday",
-      "format": "online",
-      "state": "QLD"
-    },
-    {
-      "id": "aa:au:256761",
-      "fellowship": "AA",
-      "name": "Toowoomba - ‘Yakka Gully’ - Thursday",
-      "format": "online",
-      "state": "QLD"
-    },
-    {
-      "id": "aa:au:269365",
-      "fellowship": "AA",
-      "name": "Buddina Mystery Daily Reflections Wednesday",
-      "format": "in_person",
-      "state": "QLD"
-    }
-  ],
+  "removed": [],
   "changed": [
     {
-      "id": "aa:au:252982",
+      "id": "aa:au:252561",
       "fellowship": "AA",
-      "name": "Woollahra Paddington Wednesday",
+      "name": "Gloucester Wednesday",
+      "format": "in_person",
+      "state": "NSW",
+      "fields": [
+        "schedule"
+      ]
+    },
+    {
+      "id": "aa:au:253012",
+      "fellowship": "AA",
+      "name": "Baulkham Hills Wednesday",
+      "format": "in_person",
+      "state": "NSW",
+      "fields": [
+        "schedule"
+      ]
+    },
+    {
+      "id": "aa:au:253778",
+      "fellowship": "AA",
+      "name": "Glenbrook Thursday",
       "format": "in_person",
       "state": "NSW",
       "fields": [
@@ -67,24 +58,33 @@
       ]
     },
     {
-      "id": "aa:au:253561",
+      "id": "aa:au:255571",
       "fellowship": "AA",
-      "name": "Paddington Shy Sharers Thursday",
+      "name": "Gloucester Sunday",
       "format": "in_person",
       "state": "NSW",
+      "fields": [
+        "schedule"
+      ]
+    },
+    {
+      "id": "aa:au:269591",
+      "fellowship": "AA",
+      "name": "Richmond Living Sober Sunday",
+      "format": "in_person",
+      "state": "VIC",
       "fields": [
         "notes"
       ]
     },
     {
-      "id": "aa:au:268396",
+      "id": "aa:au:270563",
       "fellowship": "AA",
-      "name": "International Three Legacies Friday",
-      "format": "online",
-      "state": "NSW",
+      "name": "Triangle Group 2 Steps Workshop Big Book Study Sunday",
+      "format": "in_person",
+      "state": "SA",
       "fields": [
-        "schedule",
-        "location"
+        "notes"
       ]
     }
   ],
