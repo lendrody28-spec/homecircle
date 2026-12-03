@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0.0",
   "country": "AU",
-  "generated_at": "2026-12-02T13:40:34.536859+00:00",
-  "report_day": "2026-12-02",
-  "previous_count": 2954,
+  "generated_at": "2026-12-03T17:57:12.731936+00:00",
+  "report_day": "2026-12-04",
+  "previous_count": 2955,
   "current_count": 2955,
-  "added_count": 1,
+  "added_count": 0,
   "removed_count": 0,
-  "changed_count": 6,
+  "changed_count": 4,
   "broken_link_count": 1,
   "link_check": {
     "ok": 297,
@@ -16,41 +16,13 @@
     "skipped": false
   },
   "stale_sources": [],
-  "added": [
-    {
-      "id": "na:au:4043",
-      "fellowship": "NA",
-      "name": "South Coast Wednesday Women's",
-      "format": "online",
-      "state": null
-    }
-  ],
+  "added": [],
   "removed": [],
   "changed": [
     {
-      "id": "aa:au:252561",
+      "id": "aa:au:265689",
       "fellowship": "AA",
-      "name": "Gloucester Wednesday",
-      "format": "in_person",
-      "state": "NSW",
-      "fields": [
-        "schedule"
-      ]
-    },
-    {
-      "id": "aa:au:253012",
-      "fellowship": "AA",
-      "name": "Baulkham Hills Wednesday",
-      "format": "in_person",
-      "state": "NSW",
-      "fields": [
-        "schedule"
-      ]
-    },
-    {
-      "id": "aa:au:253778",
-      "fellowship": "AA",
-      "name": "Glenbrook Thursday",
+      "name": "Walgett Tuesday",
       "format": "in_person",
       "state": "NSW",
       "fields": [
@@ -58,19 +30,9 @@
       ]
     },
     {
-      "id": "aa:au:255571",
-      "fellowship": "AA",
-      "name": "Gloucester Sunday",
-      "format": "in_person",
-      "state": "NSW",
-      "fields": [
-        "schedule"
-      ]
-    },
-    {
-      "id": "aa:au:269591",
-      "fellowship": "AA",
-      "name": "Richmond Living Sober Sunday",
+      "id": "na:au:3691",
+      "fellowship": "NA",
+      "name": "Richmond Brunchie",
       "format": "in_person",
       "state": "VIC",
       "fields": [
@@ -78,11 +40,21 @@
       ]
     },
     {
-      "id": "aa:au:270563",
-      "fellowship": "AA",
-      "name": "Triangle Group 2 Steps Workshop Big Book Study Sunday",
+      "id": "na:au:3749",
+      "fellowship": "NA",
+      "name": "Surrender City",
       "format": "in_person",
-      "state": "SA",
+      "state": "VIC",
+      "fields": [
+        "notes"
+      ]
+    },
+    {
+      "id": "na:au:3956",
+      "fellowship": "NA",
+      "name": "Loving Lunchie",
+      "format": "in_person",
+      "state": "VIC",
       "fields": [
         "notes"
       ]
