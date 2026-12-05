@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0.0",
   "country": "AU",
-  "generated_at": "2026-12-04T23:02:06.435042+00:00",
-  "report_day": "2026-12-05",
-  "previous_count": 2955,
+  "generated_at": "2026-12-05T22:38:21.503362+00:00",
+  "report_day": "2026-12-06",
+  "previous_count": 2956,
   "current_count": 2956,
-  "added_count": 2,
-  "removed_count": 1,
-  "changed_count": 11,
+  "added_count": 0,
+  "removed_count": 0,
+  "changed_count": 1,
   "broken_link_count": 1,
   "link_check": {
     "ok": 297,
@@ -16,149 +16,17 @@
     "skipped": false
   },
   "stale_sources": [],
-  "added": [
-    {
-      "id": "na:au:4044",
-      "fellowship": "NA",
-      "name": "Sunday spiritual steps",
-      "format": "in_person",
-      "state": "QLD"
-    },
-    {
-      "id": "na:au:4045",
-      "fellowship": "NA",
-      "name": "NA Meeting",
-      "format": "online",
-      "state": "NSW"
-    }
-  ],
-  "removed": [
-    {
-      "id": "aa:au:271480",
-      "fellowship": "AA",
-      "name": "Service Literature Discussion Meeting",
-      "format": "online",
-      "state": "SA"
-    }
-  ],
+  "added": [],
+  "removed": [],
   "changed": [
     {
-      "id": "aa:au:255527",
+      "id": "aa:au:255226",
       "fellowship": "AA",
-      "name": "Mount Martha Spiritual Concept Sunday",
+      "name": "Balwyn Calling Saturday",
       "format": "in_person",
       "state": "VIC",
       "fields": [
         "notes"
-      ]
-    },
-    {
-      "id": "aa:au:268918",
-      "fellowship": "AA",
-      "name": "Rewards of AA Women's Group Friday",
-      "format": "in_person",
-      "state": "VIC",
-      "fields": [
-        "notes"
-      ]
-    },
-    {
-      "id": "aa:au:270945",
-      "fellowship": "AA",
-      "name": "Frankston Promises Thursday",
-      "format": "in_person",
-      "state": "VIC",
-      "fields": [
-        "notes"
-      ]
-    },
-    {
-      "id": "na:au:2105",
-      "fellowship": "NA",
-      "name": "Loganlea Sunday Just for Today",
-      "format": "in_person",
-      "state": "QLD",
-      "fields": [
-        "schedule"
-      ]
-    },
-    {
-      "id": "na:au:2213",
-      "fellowship": "NA",
-      "name": "Byron Bay Thu - Literature Lunchie",
-      "format": "in_person",
-      "state": "NSW",
-      "fields": [
-        "schedule",
-        "location"
-      ]
-    },
-    {
-      "id": "na:au:2228",
-      "fellowship": "NA",
-      "name": "Port Macquarie Sat TOPIC",
-      "format": "in_person",
-      "state": "NSW",
-      "fields": [
-        "schedule",
-        "location"
-      ]
-    },
-    {
-      "id": "na:au:2229",
-      "fellowship": "NA",
-      "name": "Port Macquarie Wed - Steps and Traditions",
-      "format": "in_person",
-      "state": "NSW",
-      "fields": [
-        "notes",
-        "schedule",
-        "location"
-      ]
-    },
-    {
-      "id": "na:au:2350",
-      "fellowship": "NA",
-      "name": "Rozelle Monday Night Big Show",
-      "format": "in_person",
-      "state": "NSW",
-      "fields": [
-        "schedule",
-        "location"
-      ]
-    },
-    {
-      "id": "na:au:3782",
-      "fellowship": "NA",
-      "name": "Yeah The Girls - Thursday Women's Meeting",
-      "format": "in_person",
-      "state": "QLD",
-      "fields": [
-        "schedule"
-      ]
-    },
-    {
-      "id": "na:au:3941",
-      "fellowship": "NA",
-      "name": "Richmond Rural Meeting",
-      "format": "hybrid",
-      "state": "QLD",
-      "fields": [
-        "format",
-        "notes",
-        "schedule",
-        "online"
-      ]
-    },
-    {
-      "id": "na:au:4008",
-      "fellowship": "NA",
-      "name": "Straight Outta Logan",
-      "format": "in_person",
-      "state": "QLD",
-      "fields": [
-        "schedule",
-        "location"
       ]
     }
   ],
