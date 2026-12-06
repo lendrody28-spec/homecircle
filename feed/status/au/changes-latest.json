@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0.0",
   "country": "AU",
-  "generated_at": "2026-12-05T22:38:21.503362+00:00",
-  "report_day": "2026-12-06",
+  "generated_at": "2026-12-06T22:41:05.184623+00:00",
+  "report_day": "2026-12-07",
   "previous_count": 2956,
   "current_count": 2956,
-  "added_count": 0,
-  "removed_count": 0,
-  "changed_count": 1,
+  "added_count": 1,
+  "removed_count": 1,
+  "changed_count": 5,
   "broken_link_count": 1,
   "link_check": {
     "ok": 297,
@@ -16,17 +16,75 @@
     "skipped": false
   },
   "stale_sources": [],
-  "added": [],
-  "removed": [],
+  "added": [
+    {
+      "id": "na:au:2522",
+      "fellowship": "NA",
+      "name": "Geraldton Mon Steps & Traditions",
+      "format": "in_person",
+      "state": "WA"
+    }
+  ],
+  "removed": [
+    {
+      "id": "aa:au:271637",
+      "fellowship": "AA",
+      "name": "First Nations Friday",
+      "format": "in_person",
+      "state": "VIC"
+    }
+  ],
   "changed": [
     {
-      "id": "aa:au:255226",
+      "id": "aa:au:272100",
       "fellowship": "AA",
-      "name": "Balwyn Calling Saturday",
-      "format": "in_person",
-      "state": "VIC",
+      "name": "G.O.D. Group of Drunks International Daily Circle and Triangle Wednesday",
+      "format": "online",
+      "state": "NSW",
       "fields": [
-        "notes"
+        "schedule"
+      ]
+    },
+    {
+      "id": "aa:au:272101",
+      "fellowship": "AA",
+      "name": "G.O.D. Group of Drunks International Daily Circle and Triangle Thursday",
+      "format": "online",
+      "state": "NSW",
+      "fields": [
+        "schedule"
+      ]
+    },
+    {
+      "id": "aa:au:272102",
+      "fellowship": "AA",
+      "name": "G.O.D. Group of Drunks International Daily Circle and Triangle Friday",
+      "format": "online",
+      "state": "NSW",
+      "fields": [
+        "schedule"
+      ]
+    },
+    {
+      "id": "aa:au:272103",
+      "fellowship": "AA",
+      "name": "G.O.D. Group of Drunks International Daily Circle and Triangle Saturday",
+      "format": "online",
+      "state": "NSW",
+      "fields": [
+        "schedule"
+      ]
+    },
+    {
+      "id": "na:au:2594",
+      "fellowship": "NA",
+      "name": "NA @ The Bay",
+      "format": "in_person",
+      "state": "SA",
+      "fields": [
+        "notes",
+        "schedule",
+        "location"
       ]
     }
   ],

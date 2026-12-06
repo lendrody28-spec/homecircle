@@ -1,11 +1,11 @@
 {
   "schema_version": "1.0.0",
   "country": "AU",
-  "generated_at": "2026-12-05T22:38:21.503362+00:00",
+  "generated_at": "2026-12-06T22:41:05.184623+00:00",
   "meeting_count": 2956,
   "by_fellowship": {
-    "AA": 2199,
-    "NA": 757
+    "AA": 2198,
+    "NA": 758
   },
   "by_format": {
     "hybrid": 134,
@@ -19,27 +19,27 @@
     "QLD": 622,
     "SA": 146,
     "TAS": 52,
-    "VIC": 657,
-    "WA": 245,
+    "VIC": 656,
+    "WA": 246,
     "unknown": 1
   },
   "by_tag": {
     "closed": 87,
-    "first_nations": 13,
+    "first_nations": 12,
     "lgbtq": 69,
     "men": 77,
-    "open": 1071,
+    "open": 1072,
     "women": 163
   },
   "by_timezone_source": {
-    "source": 230,
-    "state": 2726
+    "source": 232,
+    "state": 2724
   },
   "with_coordinates": 2955,
   "with_online_url": 571,
   "with_online_phone": 217,
   "withheld": {
-    "inactive": 54,
+    "inactive": 55,
     "invalid": 0,
     "outside_country": 0,
     "temporarily_closed": 9,
@@ -50,8 +50,8 @@
       "id": "na-au-bmlt",
       "name": "NA Australia BMLT",
       "status": "ok",
-      "fetched": 757,
-      "kept": 757,
+      "fetched": 758,
+      "kept": 758,
       "withheld": {
         "unpublished": 0,
         "outside_country": 0,
@@ -64,9 +64,9 @@
       "name": "AA Australia Meeting Guide feed",
       "status": "ok",
       "fetched": 2262,
-      "kept": 2199,
+      "kept": 2198,
       "withheld": {
-        "inactive": 54,
+        "inactive": 55,
         "temporarily_closed": 9,
         "invalid": 0
       },
