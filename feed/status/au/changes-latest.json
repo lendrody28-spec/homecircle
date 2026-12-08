@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0.0",
   "country": "AU",
-  "generated_at": "2026-12-06T22:41:05.184623+00:00",
-  "report_day": "2026-12-07",
+  "generated_at": "2026-12-08T04:51:55.212935+00:00",
+  "report_day": "2026-12-08",
   "previous_count": 2956,
-  "current_count": 2956,
+  "current_count": 2957,
   "added_count": 1,
-  "removed_count": 1,
-  "changed_count": 5,
+  "removed_count": 0,
+  "changed_count": 11,
   "broken_link_count": 1,
   "link_check": {
     "ok": 297,
@@ -18,73 +18,125 @@
   "stale_sources": [],
   "added": [
     {
-      "id": "na:au:2522",
+      "id": "na:au:3848",
       "fellowship": "NA",
-      "name": "Geraldton Mon Steps & Traditions",
+      "name": "Narrabri Wednesday NA",
       "format": "in_person",
-      "state": "WA"
+      "state": "NSW"
     }
   ],
-  "removed": [
-    {
-      "id": "aa:au:271637",
-      "fellowship": "AA",
-      "name": "First Nations Friday",
-      "format": "in_person",
-      "state": "VIC"
-    }
-  ],
+  "removed": [],
   "changed": [
     {
-      "id": "aa:au:272100",
+      "id": "aa:au:251299",
       "fellowship": "AA",
-      "name": "G.O.D. Group of Drunks International Daily Circle and Triangle Wednesday",
-      "format": "online",
+      "name": "North Sydney Monday",
+      "format": "in_person",
       "state": "NSW",
+      "fields": [
+        "notes"
+      ]
+    },
+    {
+      "id": "aa:au:251868",
+      "fellowship": "AA",
+      "name": "Mackay Pioneer Steps &amp; Traditions Tuesday",
+      "format": "in_person",
+      "state": "QLD",
       "fields": [
         "schedule"
       ]
     },
     {
-      "id": "aa:au:272101",
+      "id": "aa:au:254294",
       "fellowship": "AA",
-      "name": "G.O.D. Group of Drunks International Daily Circle and Triangle Thursday",
-      "format": "online",
-      "state": "NSW",
+      "name": "Mackay Pioneer Daily Reflections Friday",
+      "format": "in_person",
+      "state": "QLD",
       "fields": [
         "schedule"
       ]
     },
     {
-      "id": "aa:au:272102",
+      "id": "aa:au:254475",
       "fellowship": "AA",
-      "name": "G.O.D. Group of Drunks International Daily Circle and Triangle Friday",
-      "format": "online",
+      "name": "Chatswood Friday Night",
+      "format": "in_person",
       "state": "NSW",
       "fields": [
-        "schedule"
+        "notes"
       ]
     },
     {
-      "id": "aa:au:272103",
+      "id": "aa:au:255794",
       "fellowship": "AA",
-      "name": "G.O.D. Group of Drunks International Daily Circle and Triangle Saturday",
-      "format": "online",
-      "state": "NSW",
-      "fields": [
-        "schedule"
-      ]
-    },
-    {
-      "id": "na:au:2594",
-      "fellowship": "NA",
-      "name": "NA @ The Bay",
+      "name": "Daw Park Sunday",
       "format": "in_person",
       "state": "SA",
       "fields": [
         "notes",
-        "schedule",
         "location"
+      ]
+    },
+    {
+      "id": "aa:au:272096",
+      "fellowship": "AA",
+      "name": "G.O.D. Group of Drunks International Daily Circle and Triangle Monday",
+      "format": "online",
+      "state": "NSW",
+      "fields": [
+        "schedule"
+      ]
+    },
+    {
+      "id": "aa:au:272099",
+      "fellowship": "AA",
+      "name": "G.O.D. Group of Drunks International Daily Circle and Triangle Tuesday",
+      "format": "online",
+      "state": "NSW",
+      "fields": [
+        "schedule"
+      ]
+    },
+    {
+      "id": "aa:au:272104",
+      "fellowship": "AA",
+      "name": "G.O.D. Group of Drunks International Daily Circle and Triangle Sunday",
+      "format": "online",
+      "state": "NSW",
+      "fields": [
+        "schedule"
+      ]
+    },
+    {
+      "id": "aa:au:272205",
+      "fellowship": "AA",
+      "name": "Pakenham Discussion Thursday",
+      "format": "in_person",
+      "state": "VIC",
+      "fields": [
+        "notes"
+      ]
+    },
+    {
+      "id": "na:au:3959",
+      "fellowship": "NA",
+      "name": "The Spirit of Recovery",
+      "format": "in_person",
+      "state": "NSW",
+      "fields": [
+        "notes",
+        "schedule"
+      ]
+    },
+    {
+      "id": "na:au:3994",
+      "fellowship": "NA",
+      "name": "Bankstown Tuesday Night",
+      "format": "in_person",
+      "state": "NSW",
+      "fields": [
+        "notes"
       ]
     }
   ],

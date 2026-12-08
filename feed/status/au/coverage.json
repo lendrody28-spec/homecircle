@@ -1,20 +1,20 @@
 {
   "schema_version": "1.0.0",
   "country": "AU",
-  "generated_at": "2026-12-06T22:41:05.184623+00:00",
-  "meeting_count": 2956,
+  "generated_at": "2026-12-08T04:51:55.212935+00:00",
+  "meeting_count": 2957,
   "by_fellowship": {
     "AA": 2198,
-    "NA": 758
+    "NA": 759
   },
   "by_format": {
     "hybrid": 134,
-    "in_person": 2366,
+    "in_person": 2367,
     "online": 456
   },
   "by_state": {
     "ACT": 61,
-    "NSW": 1146,
+    "NSW": 1147,
     "NT": 26,
     "QLD": 622,
     "SA": 146,
@@ -32,10 +32,10 @@
     "women": 163
   },
   "by_timezone_source": {
-    "source": 232,
-    "state": 2724
+    "source": 234,
+    "state": 2723
   },
-  "with_coordinates": 2955,
+  "with_coordinates": 2956,
   "with_online_url": 571,
   "with_online_phone": 217,
   "withheld": {
@@ -50,8 +50,8 @@
       "id": "na-au-bmlt",
       "name": "NA Australia BMLT",
       "status": "ok",
-      "fetched": 758,
-      "kept": 758,
+      "fetched": 759,
+      "kept": 759,
       "withheld": {
         "unpublished": 0,
         "outside_country": 0,
