@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0.0",
   "country": "AU",
-  "generated_at": "2026-12-08T04:51:55.212935+00:00",
-  "report_day": "2026-12-08",
-  "previous_count": 2956,
+  "generated_at": "2026-12-09T01:43:30.434747+00:00",
+  "report_day": "2026-12-09",
+  "previous_count": 2957,
   "current_count": 2957,
-  "added_count": 1,
+  "added_count": 0,
   "removed_count": 0,
-  "changed_count": 11,
+  "changed_count": 4,
   "broken_link_count": 1,
   "link_check": {
     "ok": 297,
@@ -16,21 +16,13 @@
     "skipped": false
   },
   "stale_sources": [],
-  "added": [
-    {
-      "id": "na:au:3848",
-      "fellowship": "NA",
-      "name": "Narrabri Wednesday NA",
-      "format": "in_person",
-      "state": "NSW"
-    }
-  ],
+  "added": [],
   "removed": [],
   "changed": [
     {
-      "id": "aa:au:251299",
+      "id": "aa:au:250917",
       "fellowship": "AA",
-      "name": "North Sydney Monday",
+      "name": "Gosford Monday",
       "format": "in_person",
       "state": "NSW",
       "fields": [
@@ -38,101 +30,29 @@
       ]
     },
     {
-      "id": "aa:au:251868",
+      "id": "aa:au:252279",
       "fellowship": "AA",
-      "name": "Mackay Pioneer Steps &amp; Traditions Tuesday",
-      "format": "in_person",
-      "state": "QLD",
-      "fields": [
-        "schedule"
-      ]
-    },
-    {
-      "id": "aa:au:254294",
-      "fellowship": "AA",
-      "name": "Mackay Pioneer Daily Reflections Friday",
-      "format": "in_person",
-      "state": "QLD",
-      "fields": [
-        "schedule"
-      ]
-    },
-    {
-      "id": "aa:au:254475",
-      "fellowship": "AA",
-      "name": "Chatswood Friday Night",
+      "name": "Concord West Tuesday",
       "format": "in_person",
       "state": "NSW",
       "fields": [
-        "notes"
+        "schedule"
       ]
     },
     {
-      "id": "aa:au:255794",
+      "id": "aa:au:252296",
       "fellowship": "AA",
-      "name": "Daw Park Sunday",
+      "name": "Windsor Tuesday",
       "format": "in_person",
-      "state": "SA",
-      "fields": [
-        "notes",
-        "location"
-      ]
-    },
-    {
-      "id": "aa:au:272096",
-      "fellowship": "AA",
-      "name": "G.O.D. Group of Drunks International Daily Circle and Triangle Monday",
-      "format": "online",
       "state": "NSW",
       "fields": [
         "schedule"
       ]
     },
     {
-      "id": "aa:au:272099",
+      "id": "aa:au:254520",
       "fellowship": "AA",
-      "name": "G.O.D. Group of Drunks International Daily Circle and Triangle Tuesday",
-      "format": "online",
-      "state": "NSW",
-      "fields": [
-        "schedule"
-      ]
-    },
-    {
-      "id": "aa:au:272104",
-      "fellowship": "AA",
-      "name": "G.O.D. Group of Drunks International Daily Circle and Triangle Sunday",
-      "format": "online",
-      "state": "NSW",
-      "fields": [
-        "schedule"
-      ]
-    },
-    {
-      "id": "aa:au:272205",
-      "fellowship": "AA",
-      "name": "Pakenham Discussion Thursday",
-      "format": "in_person",
-      "state": "VIC",
-      "fields": [
-        "notes"
-      ]
-    },
-    {
-      "id": "na:au:3959",
-      "fellowship": "NA",
-      "name": "The Spirit of Recovery",
-      "format": "in_person",
-      "state": "NSW",
-      "fields": [
-        "notes",
-        "schedule"
-      ]
-    },
-    {
-      "id": "na:au:3994",
-      "fellowship": "NA",
-      "name": "Bankstown Tuesday Night",
+      "name": "Wollongong Friday 7pm",
       "format": "in_person",
       "state": "NSW",
       "fields": [
