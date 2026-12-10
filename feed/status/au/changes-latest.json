@@ -1,28 +1,64 @@
 {
   "schema_version": "1.0.0",
   "country": "AU",
-  "generated_at": "2026-12-09T01:43:30.434747+00:00",
-  "report_day": "2026-12-09",
+  "generated_at": "2026-12-10T06:09:03.550153+00:00",
+  "report_day": "2026-12-10",
   "previous_count": 2957,
-  "current_count": 2957,
+  "current_count": 2952,
   "added_count": 0,
-  "removed_count": 0,
+  "removed_count": 5,
   "changed_count": 4,
   "broken_link_count": 1,
   "link_check": {
-    "ok": 297,
+    "ok": 296,
     "broken": 1,
     "blocked_by_host": 22,
     "skipped": false
   },
   "stale_sources": [],
   "added": [],
-  "removed": [],
+  "removed": [
+    {
+      "id": "aa:au:269609",
+      "fellowship": "AA",
+      "name": "Mackay Beginners Wednesday",
+      "format": "in_person",
+      "state": "QLD"
+    },
+    {
+      "id": "aa:au:269809",
+      "fellowship": "AA",
+      "name": "Wednesday Women's Spiritual Concept",
+      "format": "in_person",
+      "state": "VIC"
+    },
+    {
+      "id": "aa:au:271697",
+      "fellowship": "AA",
+      "name": "MaD HaTTeRs Morning Meditation Monday",
+      "format": "online",
+      "state": "NSW"
+    },
+    {
+      "id": "aa:au:271699",
+      "fellowship": "AA",
+      "name": "MaD HaTTeRs Morning Meditation Wednesday",
+      "format": "online",
+      "state": "NSW"
+    },
+    {
+      "id": "aa:au:271700",
+      "fellowship": "AA",
+      "name": "MaD HaTTeRs Morning Meditation Friday",
+      "format": "online",
+      "state": "NSW"
+    }
+  ],
   "changed": [
     {
-      "id": "aa:au:250917",
+      "id": "aa:au:254475",
       "fellowship": "AA",
-      "name": "Gosford Monday",
+      "name": "Chatswood Friday Night",
       "format": "in_person",
       "state": "NSW",
       "fields": [
@@ -30,31 +66,31 @@
       ]
     },
     {
-      "id": "aa:au:252279",
+      "id": "aa:au:254557",
       "fellowship": "AA",
-      "name": "Concord West Tuesday",
-      "format": "in_person",
-      "state": "NSW",
+      "name": "H.O.P.E. Friday Online",
+      "format": "online",
+      "state": "VIC",
       "fields": [
-        "schedule"
+        "notes"
       ]
     },
     {
-      "id": "aa:au:252296",
+      "id": "aa:au:254893",
       "fellowship": "AA",
-      "name": "Windsor Tuesday",
+      "name": "Ballarat Serenity Saturday",
       "format": "in_person",
-      "state": "NSW",
+      "state": "VIC",
       "fields": [
-        "schedule"
+        "notes"
       ]
     },
     {
-      "id": "aa:au:254520",
+      "id": "aa:au:259187",
       "fellowship": "AA",
-      "name": "Wollongong Friday 7pm",
+      "name": "Women's Spiritual Concepts and Daily Reflections Wednesday",
       "format": "in_person",
-      "state": "NSW",
+      "state": "VIC",
       "fields": [
         "notes"
       ]
