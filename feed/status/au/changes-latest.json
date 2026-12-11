@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0.0",
   "country": "AU",
-  "generated_at": "2026-12-10T06:09:03.550153+00:00",
-  "report_day": "2026-12-10",
-  "previous_count": 2957,
-  "current_count": 2952,
-  "added_count": 0,
-  "removed_count": 5,
-  "changed_count": 4,
+  "generated_at": "2026-12-11T07:57:55.039904+00:00",
+  "report_day": "2026-12-11",
+  "previous_count": 2952,
+  "current_count": 2949,
+  "added_count": 1,
+  "removed_count": 4,
+  "changed_count": 6,
   "broken_link_count": 1,
   "link_check": {
     "ok": 296,
@@ -16,81 +16,103 @@
     "skipped": false
   },
   "stale_sources": [],
-  "added": [],
+  "added": [
+    {
+      "id": "aa:au:272236",
+      "fellowship": "AA",
+      "name": "Language of the Heart McLaren Vale Thursday",
+      "format": "in_person",
+      "state": "SA"
+    }
+  ],
   "removed": [
     {
-      "id": "aa:au:269609",
-      "fellowship": "AA",
-      "name": "Mackay Beginners Wednesday",
-      "format": "in_person",
-      "state": "QLD"
-    },
-    {
-      "id": "aa:au:269809",
-      "fellowship": "AA",
-      "name": "Wednesday Women's Spiritual Concept",
-      "format": "in_person",
-      "state": "VIC"
-    },
-    {
-      "id": "aa:au:271697",
-      "fellowship": "AA",
-      "name": "MaD HaTTeRs Morning Meditation Monday",
+      "id": "na:au:3626",
+      "fellowship": "NA",
+      "name": "Spiritual Principle a Day",
       "format": "online",
       "state": "NSW"
     },
     {
-      "id": "aa:au:271699",
-      "fellowship": "AA",
-      "name": "MaD HaTTeRs Morning Meditation Wednesday",
+      "id": "na:au:3643",
+      "fellowship": "NA",
+      "name": "Spiritual Principle a Day",
       "format": "online",
       "state": "NSW"
     },
     {
-      "id": "aa:au:271700",
-      "fellowship": "AA",
-      "name": "MaD HaTTeRs Morning Meditation Friday",
+      "id": "na:au:3748",
+      "fellowship": "NA",
+      "name": "Spiritual Principle a Day",
       "format": "online",
+      "state": "NSW"
+    },
+    {
+      "id": "na:au:3959",
+      "fellowship": "NA",
+      "name": "The Spirit of Recovery",
+      "format": "in_person",
       "state": "NSW"
     }
   ],
   "changed": [
     {
-      "id": "aa:au:254475",
+      "id": "aa:au:253994",
       "fellowship": "AA",
-      "name": "Chatswood Friday Night",
+      "name": "North Perth Vincent St Early Recovery Friday",
+      "format": "in_person",
+      "state": "WA",
+      "fields": [
+        "notes"
+      ]
+    },
+    {
+      "id": "aa:au:254123",
+      "fellowship": "AA",
+      "name": "Forest Hill Friday",
+      "format": "in_person",
+      "state": "VIC",
+      "fields": [
+        "notes"
+      ]
+    },
+    {
+      "id": "aa:au:268926",
+      "fellowship": "AA",
+      "name": "Frankston Friday Afternoon",
+      "format": "in_person",
+      "state": "VIC",
+      "fields": [
+        "notes"
+      ]
+    },
+    {
+      "id": "na:au:2213",
+      "fellowship": "NA",
+      "name": "Byron Bay Thu - Literature Lunchie",
       "format": "in_person",
       "state": "NSW",
       "fields": [
-        "notes"
+        "location"
       ]
     },
     {
-      "id": "aa:au:254557",
-      "fellowship": "AA",
-      "name": "H.O.P.E. Friday Online",
-      "format": "online",
-      "state": "VIC",
-      "fields": [
-        "notes"
-      ]
-    },
-    {
-      "id": "aa:au:254893",
-      "fellowship": "AA",
-      "name": "Ballarat Serenity Saturday",
+      "id": "na:au:2223",
+      "fellowship": "NA",
+      "name": "Wednesday Night Steps",
       "format": "in_person",
-      "state": "VIC",
+      "state": "NSW",
       "fields": [
-        "notes"
+        "name",
+        "schedule"
       ]
     },
     {
-      "id": "aa:au:259187",
-      "fellowship": "AA",
-      "name": "Women's Spiritual Concepts and Daily Reflections Wednesday",
+      "id": "na:au:3706",
+      "fellowship": "NA",
+      "name": "Newcastle Lunchtime meeting",
       "format": "in_person",
-      "state": "VIC",
+      "state": "NSW",
       "fields": [
         "notes"
       ]
