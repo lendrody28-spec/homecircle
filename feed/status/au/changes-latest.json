@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0.0",
   "country": "AU",
-  "generated_at": "2026-12-11T07:57:55.039904+00:00",
-  "report_day": "2026-12-11",
-  "previous_count": 2952,
+  "generated_at": "2026-12-12T08:04:42.786908+00:00",
+  "report_day": "2026-12-12",
+  "previous_count": 2949,
   "current_count": 2949,
-  "added_count": 1,
-  "removed_count": 4,
-  "changed_count": 6,
+  "added_count": 0,
+  "removed_count": 0,
+  "changed_count": 3,
   "broken_link_count": 1,
   "link_check": {
     "ok": 296,
@@ -16,60 +16,13 @@
     "skipped": false
   },
   "stale_sources": [],
-  "added": [
-    {
-      "id": "aa:au:272236",
-      "fellowship": "AA",
-      "name": "Language of the Heart McLaren Vale Thursday",
-      "format": "in_person",
-      "state": "SA"
-    }
-  ],
-  "removed": [
-    {
-      "id": "na:au:3626",
-      "fellowship": "NA",
-      "name": "Spiritual Principle a Day",
-      "format": "online",
-      "state": "NSW"
-    },
-    {
-      "id": "na:au:3643",
-      "fellowship": "NA",
-      "name": "Spiritual Principle a Day",
-      "format": "online",
-      "state": "NSW"
-    },
-    {
-      "id": "na:au:3748",
-      "fellowship": "NA",
-      "name": "Spiritual Principle a Day",
-      "format": "online",
-      "state": "NSW"
-    },
-    {
-      "id": "na:au:3959",
-      "fellowship": "NA",
-      "name": "The Spirit of Recovery",
-      "format": "in_person",
-      "state": "NSW"
-    }
-  ],
+  "added": [],
+  "removed": [],
   "changed": [
     {
-      "id": "aa:au:253994",
-      "fellowship": "AA",
-      "name": "North Perth Vincent St Early Recovery Friday",
-      "format": "in_person",
-      "state": "WA",
-      "fields": [
-        "notes"
-      ]
-    },
-    {
-      "id": "aa:au:254123",
-      "fellowship": "AA",
-      "name": "Forest Hill Friday",
+      "id": "na:au:2499",
+      "fellowship": "NA",
+      "name": "Shepparton Tuesday",
       "format": "in_person",
       "state": "VIC",
       "fields": [
@@ -77,9 +30,9 @@
       ]
     },
     {
-      "id": "aa:au:268926",
-      "fellowship": "AA",
-      "name": "Frankston Friday Afternoon",
+      "id": "na:au:3072",
+      "fellowship": "NA",
+      "name": "Shepparton Thursday JFT",
       "format": "in_person",
       "state": "VIC",
       "fields": [
@@ -87,32 +40,11 @@
       ]
     },
     {
-      "id": "na:au:2213",
+      "id": "na:au:3073",
       "fellowship": "NA",
-      "name": "Byron Bay Thu - Literature Lunchie",
+      "name": "South Shepparton Saturday",
       "format": "in_person",
-      "state": "NSW",
-      "fields": [
-        "location"
-      ]
-    },
-    {
-      "id": "na:au:2223",
-      "fellowship": "NA",
-      "name": "Wednesday Night Steps",
-      "format": "in_person",
-      "state": "NSW",
-      "fields": [
-        "name",
-        "schedule"
-      ]
-    },
-    {
-      "id": "na:au:3706",
-      "fellowship": "NA",
-      "name": "Newcastle Lunchtime meeting",
-      "format": "in_person",
-      "state": "NSW",
+      "state": "VIC",
       "fields": [
         "notes"
       ]
