@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0.0",
   "country": "AU",
-  "generated_at": "2026-12-12T08:04:42.786908+00:00",
-  "report_day": "2026-12-12",
+  "generated_at": "2026-12-13T06:17:34.602898+00:00",
+  "report_day": "2026-12-13",
   "previous_count": 2949,
-  "current_count": 2949,
+  "current_count": 2948,
   "added_count": 0,
-  "removed_count": 0,
-  "changed_count": 3,
+  "removed_count": 1,
+  "changed_count": 2,
   "broken_link_count": 1,
   "link_check": {
     "ok": 296,
@@ -17,34 +17,32 @@
   },
   "stale_sources": [],
   "added": [],
-  "removed": [],
+  "removed": [
+    {
+      "id": "aa:au:271798",
+      "fellowship": "AA",
+      "name": "Came to Believe Thursday Nights",
+      "format": "in_person",
+      "state": "NSW"
+    }
+  ],
   "changed": [
     {
-      "id": "na:au:2499",
-      "fellowship": "NA",
-      "name": "Shepparton Tuesday",
+      "id": "aa:au:255093",
+      "fellowship": "AA",
+      "name": "Wagga Wagga AA Its Saturday",
       "format": "in_person",
-      "state": "VIC",
+      "state": "NSW",
       "fields": [
         "notes"
       ]
     },
     {
-      "id": "na:au:3072",
-      "fellowship": "NA",
-      "name": "Shepparton Thursday JFT",
+      "id": "aa:au:265396",
+      "fellowship": "AA",
+      "name": "Lismore Womens Tuesday",
       "format": "in_person",
-      "state": "VIC",
-      "fields": [
-        "notes"
-      ]
-    },
-    {
-      "id": "na:au:3073",
-      "fellowship": "NA",
-      "name": "South Shepparton Saturday",
-      "format": "in_person",
-      "state": "VIC",
+      "state": "NSW",
       "fields": [
         "notes"
       ]
