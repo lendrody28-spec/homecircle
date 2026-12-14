@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0.0",
   "country": "AU",
-  "generated_at": "2026-12-13T06:17:34.602898+00:00",
-  "report_day": "2026-12-13",
-  "previous_count": 2949,
-  "current_count": 2948,
+  "generated_at": "2026-12-14T06:11:27.864799+00:00",
+  "report_day": "2026-12-14",
+  "previous_count": 2948,
+  "current_count": 2946,
   "added_count": 0,
-  "removed_count": 1,
-  "changed_count": 2,
+  "removed_count": 2,
+  "changed_count": 0,
   "broken_link_count": 1,
   "link_check": {
     "ok": 296,
@@ -19,35 +19,21 @@
   "added": [],
   "removed": [
     {
-      "id": "aa:au:271798",
+      "id": "aa:au:271001",
       "fellowship": "AA",
-      "name": "Came to Believe Thursday Nights",
+      "name": "Sutherland Women's Unity Sunday",
       "format": "in_person",
       "state": "NSW"
-    }
-  ],
-  "changed": [
-    {
-      "id": "aa:au:255093",
-      "fellowship": "AA",
-      "name": "Wagga Wagga AA Its Saturday",
-      "format": "in_person",
-      "state": "NSW",
-      "fields": [
-        "notes"
-      ]
     },
     {
-      "id": "aa:au:265396",
+      "id": "aa:au:272109",
       "fellowship": "AA",
-      "name": "Lismore Womens Tuesday",
+      "name": "Bulimba Freethinkers/Secular",
       "format": "in_person",
-      "state": "NSW",
-      "fields": [
-        "notes"
-      ]
+      "state": "QLD"
     }
   ],
+  "changed": [],
   "broken_links": [
     {
       "id": "na:au:2510",
