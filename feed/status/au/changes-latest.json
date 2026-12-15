@@ -1,39 +1,204 @@
 {
   "schema_version": "1.0.0",
   "country": "AU",
-  "generated_at": "2026-12-14T06:11:27.864799+00:00",
-  "report_day": "2026-12-14",
-  "previous_count": 2948,
-  "current_count": 2946,
-  "added_count": 0,
-  "removed_count": 2,
-  "changed_count": 0,
+  "generated_at": "2026-12-15T12:30:23.204607+00:00",
+  "report_day": "2026-12-15",
+  "previous_count": 2946,
+  "current_count": 2941,
+  "added_count": 1,
+  "removed_count": 6,
+  "changed_count": 12,
   "broken_link_count": 1,
   "link_check": {
-    "ok": 296,
+    "ok": 295,
     "broken": 1,
     "blocked_by_host": 22,
     "skipped": false
   },
   "stale_sources": [],
-  "added": [],
-  "removed": [
+  "added": [
     {
-      "id": "aa:au:271001",
-      "fellowship": "AA",
-      "name": "Sutherland Women's Unity Sunday",
-      "format": "in_person",
-      "state": "NSW"
-    },
-    {
-      "id": "aa:au:272109",
-      "fellowship": "AA",
-      "name": "Bulimba Freethinkers/Secular",
+      "id": "na:au:4047",
+      "fellowship": "NA",
+      "name": "Fellowship Friday",
       "format": "in_person",
       "state": "QLD"
     }
   ],
-  "changed": [],
+  "removed": [
+    {
+      "id": "aa:au:251997",
+      "fellowship": "AA",
+      "name": "Goulburn Tuesday",
+      "format": "in_person",
+      "state": "NSW"
+    },
+    {
+      "id": "aa:au:253666",
+      "fellowship": "AA",
+      "name": "Goulburn Thursday",
+      "format": "in_person",
+      "state": "NSW"
+    },
+    {
+      "id": "na:au:2225",
+      "fellowship": "NA",
+      "name": "Tuncurry Sunday - Just for Today",
+      "format": "in_person",
+      "state": "NSW"
+    },
+    {
+      "id": "na:au:3212",
+      "fellowship": "NA",
+      "name": "Tuncurry Literature",
+      "format": "in_person",
+      "state": "NSW"
+    },
+    {
+      "id": "na:au:3999",
+      "fellowship": "NA",
+      "name": "NA Southern Highlands",
+      "format": "in_person",
+      "state": "NSW"
+    },
+    {
+      "id": "na:au:4030",
+      "fellowship": "NA",
+      "name": "The Literature Circle",
+      "format": "online",
+      "state": "WA"
+    }
+  ],
+  "changed": [
+    {
+      "id": "aa:au:253435",
+      "fellowship": "AA",
+      "name": "Sobriety in the City Melbourne City Thursday",
+      "format": "in_person",
+      "state": "VIC",
+      "fields": [
+        "notes"
+      ]
+    },
+    {
+      "id": "aa:au:253780",
+      "fellowship": "AA",
+      "name": "Buderim Beginners",
+      "format": "in_person",
+      "state": "QLD",
+      "fields": [
+        "notes"
+      ]
+    },
+    {
+      "id": "aa:au:254998",
+      "fellowship": "AA",
+      "name": "Rainbow Room Kensington Saturday - CLOSED IN 2027",
+      "format": "in_person",
+      "state": "SA",
+      "fields": [
+        "name",
+        "notes"
+      ]
+    },
+    {
+      "id": "aa:au:255482",
+      "fellowship": "AA",
+      "name": "Nowra Beginners 2nd Sunday of Each Month",
+      "format": "in_person",
+      "state": "NSW",
+      "fields": [
+        "location"
+      ]
+    },
+    {
+      "id": "aa:au:260692",
+      "fellowship": "AA",
+      "name": "Flinders Street Thursday",
+      "format": "in_person",
+      "state": "SA",
+      "fields": [
+        "notes"
+      ]
+    },
+    {
+      "id": "aa:au:263972",
+      "fellowship": "AA",
+      "name": "Thornbury Big Book Monday",
+      "format": "in_person",
+      "state": "VIC",
+      "fields": [
+        "location"
+      ]
+    },
+    {
+      "id": "aa:au:271621",
+      "fellowship": "AA",
+      "name": "The Cheeky Monkey Saturday Night Beginners and Topic",
+      "format": "in_person",
+      "state": "VIC",
+      "fields": [
+        "notes"
+      ]
+    },
+    {
+      "id": "aa:au:271817",
+      "fellowship": "AA",
+      "name": "Nowra Beginners  4th Sunday of Each Month",
+      "format": "in_person",
+      "state": "NSW",
+      "fields": [
+        "location"
+      ]
+    },
+    {
+      "id": "na:au:2324",
+      "fellowship": "NA",
+      "name": "North Sydney Fri JFT",
+      "format": "in_person",
+      "state": "NSW",
+      "fields": [
+        "notes",
+        "schedule",
+        "location"
+      ]
+    },
+    {
+      "id": "na:au:2372",
+      "fellowship": "NA",
+      "name": "Sydenham 6PM (MIXED NUTS)",
+      "format": "in_person",
+      "state": "NSW",
+      "fields": [
+        "notes",
+        "schedule",
+        "location"
+      ]
+    },
+    {
+      "id": "na:au:2594",
+      "fellowship": "NA",
+      "name": "NA @ The Bay",
+      "format": "in_person",
+      "state": "SA",
+      "fields": [
+        "notes",
+        "location"
+      ]
+    },
+    {
+      "id": "na:au:4015",
+      "fellowship": "NA",
+      "name": "NA Hour of Power",
+      "format": "in_person",
+      "state": "NSW",
+      "fields": [
+        "name",
+        "schedule",
+        "location"
+      ]
+    }
+  ],
   "broken_links": [
     {
       "id": "na:au:2510",
