@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0.0",
   "country": "AU",
-  "generated_at": "2026-12-16T07:38:25.111258+00:00",
-  "report_day": "2026-12-16",
-  "previous_count": 2941,
+  "generated_at": "2026-12-16T22:56:59.351418+00:00",
+  "report_day": "2026-12-17",
+  "previous_count": 2944,
   "current_count": 2944,
-  "added_count": 3,
+  "added_count": 0,
   "removed_count": 0,
-  "changed_count": 8,
+  "changed_count": 1,
   "broken_link_count": 1,
   "link_check": {
     "ok": 295,
@@ -16,109 +16,17 @@
     "skipped": false
   },
   "stale_sources": [],
-  "added": [
-    {
-      "id": "aa:au:255142",
-      "fellowship": "AA",
-      "name": "Salisbury Saturday",
-      "format": "in_person",
-      "state": "SA"
-    },
-    {
-      "id": "aa:au:272249",
-      "fellowship": "AA",
-      "name": "Mackay Pioneer ID Thursday",
-      "format": "in_person",
-      "state": "QLD"
-    },
-    {
-      "id": "aa:au:272250",
-      "fellowship": "AA",
-      "name": "Mackay Hope Group ID Wednesday",
-      "format": "in_person",
-      "state": "QLD"
-    }
-  ],
+  "added": [],
   "removed": [],
   "changed": [
     {
-      "id": "aa:au:251060",
-      "fellowship": "AA",
-      "name": "Mackay Hope Monday",
-      "format": "in_person",
-      "state": "QLD",
-      "fields": [
-        "schedule"
-      ]
-    },
-    {
-      "id": "aa:au:252843",
-      "fellowship": "AA",
-      "name": "The Deal Mens Wednesday",
-      "format": "in_person",
-      "state": "VIC",
-      "fields": [
-        "notes"
-      ]
-    },
-    {
-      "id": "aa:au:254327",
-      "fellowship": "AA",
-      "name": "Kirribilli Road To Recovery Friday",
-      "format": "in_person",
-      "state": "NSW",
-      "fields": [
-        "notes"
-      ]
-    },
-    {
-      "id": "aa:au:254700",
-      "fellowship": "AA",
-      "name": "Coolum Beach Open Topic Saturday",
-      "format": "in_person",
-      "state": "QLD",
-      "fields": [
-        "schedule"
-      ]
-    },
-    {
-      "id": "aa:au:260093",
-      "fellowship": "AA",
-      "name": "Forbes Wednesday",
-      "format": "hybrid",
-      "state": "NSW",
-      "fields": [
-        "notes"
-      ]
-    },
-    {
-      "id": "aa:au:271715",
-      "fellowship": "AA",
-      "name": "Ballina Monday Meditation",
-      "format": "in_person",
-      "state": "NSW",
-      "fields": [
-        "notes"
-      ]
-    },
-    {
-      "id": "aa:au:271776",
-      "fellowship": "AA",
-      "name": "St Stephen’s Tuesday",
-      "format": "in_person",
-      "state": "NSW",
-      "fields": [
-        "notes"
-      ]
-    },
-    {
-      "id": "na:au:2750",
+      "id": "na:au:3882",
       "fellowship": "NA",
-      "name": "South Road Recovery",
+      "name": "Goulburn Womens Meeting- NWW",
       "format": "in_person",
-      "state": "VIC",
+      "state": "NSW",
       "fields": [
-        "notes",
+        "name",
         "schedule"
       ]
     }
