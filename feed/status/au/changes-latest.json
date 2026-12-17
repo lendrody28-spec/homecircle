@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0.0",
   "country": "AU",
-  "generated_at": "2026-12-16T22:56:59.351418+00:00",
-  "report_day": "2026-12-17",
+  "generated_at": "2026-12-17T20:23:40.130158+00:00",
+  "report_day": "2026-12-18",
   "previous_count": 2944,
   "current_count": 2944,
   "added_count": 0,
   "removed_count": 0,
-  "changed_count": 1,
+  "changed_count": 10,
   "broken_link_count": 1,
   "link_check": {
     "ok": 295,
@@ -20,14 +20,104 @@
   "removed": [],
   "changed": [
     {
-      "id": "na:au:3882",
-      "fellowship": "NA",
-      "name": "Goulburn Womens Meeting- NWW",
+      "id": "aa:au:252843",
+      "fellowship": "AA",
+      "name": "The Deal Mens Wednesday",
+      "format": "in_person",
+      "state": "VIC",
+      "fields": [
+        "notes"
+      ]
+    },
+    {
+      "id": "aa:au:252982",
+      "fellowship": "AA",
+      "name": "Woollahra Paddington Wednesday",
       "format": "in_person",
       "state": "NSW",
       "fields": [
-        "name",
+        "notes"
+      ]
+    },
+    {
+      "id": "aa:au:254918",
+      "fellowship": "AA",
+      "name": "Sussex Inlet Saturday",
+      "format": "in_person",
+      "state": "NSW",
+      "fields": [
+        "notes"
+      ]
+    },
+    {
+      "id": "aa:au:255735",
+      "fellowship": "AA",
+      "name": "The Usual Suspects Sunday",
+      "format": "in_person",
+      "state": "NSW",
+      "fields": [
+        "notes"
+      ]
+    },
+    {
+      "id": "aa:au:260093",
+      "fellowship": "AA",
+      "name": "Forbes Wednesday",
+      "format": "hybrid",
+      "state": "NSW",
+      "fields": [
+        "notes"
+      ]
+    },
+    {
+      "id": "aa:au:260454",
+      "fellowship": "AA",
+      "name": "Sunday Sunset",
+      "format": "in_person",
+      "state": "ACT",
+      "fields": [
+        "notes"
+      ]
+    },
+    {
+      "id": "aa:au:263599",
+      "fellowship": "AA",
+      "name": "Friday Thomastown",
+      "format": "in_person",
+      "state": "VIC",
+      "fields": [
+        "notes"
+      ]
+    },
+    {
+      "id": "aa:au:268427",
+      "fellowship": "AA",
+      "name": "St Ives AA Sunrise Friday",
+      "format": "in_person",
+      "state": "NSW",
+      "fields": [
+        "notes"
+      ]
+    },
+    {
+      "id": "na:au:3966",
+      "fellowship": "NA",
+      "name": "NA Women's Only Mount Gambier Meeting",
+      "format": "in_person",
+      "state": "SA",
+      "fields": [
+        "notes",
         "schedule"
+      ]
+    },
+    {
+      "id": "na:au:3984",
+      "fellowship": "NA",
+      "name": "Townsville women’s",
+      "format": "in_person",
+      "state": "QLD",
+      "fields": [
+        "location"
       ]
     }
   ],
