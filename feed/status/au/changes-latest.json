@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0.0",
   "country": "AU",
-  "generated_at": "2026-12-18T20:23:35.351841+00:00",
-  "report_day": "2026-12-19",
-  "previous_count": 2944,
+  "generated_at": "2026-12-19T19:37:01.665253+00:00",
+  "report_day": "2026-12-20",
+  "previous_count": 2943,
   "current_count": 2943,
   "added_count": 0,
-  "removed_count": 1,
-  "changed_count": 9,
+  "removed_count": 0,
+  "changed_count": 5,
   "broken_link_count": 1,
   "link_check": {
     "ok": 295,
@@ -17,40 +17,12 @@
   },
   "stale_sources": [],
   "added": [],
-  "removed": [
-    {
-      "id": "na:au:2285",
-      "fellowship": "NA",
-      "name": "Friday Tynte Street",
-      "format": "in_person",
-      "state": "SA"
-    }
-  ],
+  "removed": [],
   "changed": [
     {
-      "id": "aa:au:252062",
+      "id": "aa:au:251847",
       "fellowship": "AA",
-      "name": "Ashfield Tuesday",
-      "format": "in_person",
-      "state": "NSW",
-      "fields": [
-        "notes"
-      ]
-    },
-    {
-      "id": "aa:au:253038",
-      "fellowship": "AA",
-      "name": "Ashfield 'Similarities, Not the Differences' Thursday",
-      "format": "in_person",
-      "state": "NSW",
-      "fields": [
-        "notes"
-      ]
-    },
-    {
-      "id": "aa:au:253418",
-      "fellowship": "AA",
-      "name": "Mitcham Daily Reflections Thursday",
+      "name": "Harmony Northcote Tuesday",
       "format": "in_person",
       "state": "VIC",
       "fields": [
@@ -58,64 +30,46 @@
       ]
     },
     {
-      "id": "aa:au:253561",
+      "id": "aa:au:269393",
       "fellowship": "AA",
-      "name": "Paddington Shy Sharers Thursday",
-      "format": "in_person",
-      "state": "NSW",
-      "fields": [
-        "notes"
-      ]
-    },
-    {
-      "id": "aa:au:253612",
-      "fellowship": "AA",
-      "name": "West End Meditation 11th Step Group",
-      "format": "in_person",
-      "state": "QLD",
-      "fields": [
-        "notes"
-      ]
-    },
-    {
-      "id": "aa:au:253767",
-      "fellowship": "AA",
-      "name": "Daily Reflections Chatswood Thursday",
-      "format": "in_person",
-      "state": "NSW",
-      "fields": [
-        "notes"
-      ]
-    },
-    {
-      "id": "aa:au:268697",
-      "fellowship": "AA",
-      "name": "Dromana Twilight Friday",
+      "name": "Geelong Chapter Six Saturday",
       "format": "in_person",
       "state": "VIC",
       "fields": [
-        "notes"
+        "tags"
       ]
     },
     {
-      "id": "aa:au:272083",
-      "fellowship": "AA",
-      "name": "Our Primary Purpose South Melbourne Thursday",
-      "format": "in_person",
-      "state": "VIC",
-      "fields": [
-        "notes"
-      ]
-    },
-    {
-      "id": "na:au:2372",
+      "id": "na:au:2395",
       "fellowship": "NA",
-      "name": "Sydenham 6PM (MIXED NUTS)",
+      "name": "Annandale Thur - Spiritual Principle a Day",
       "format": "in_person",
       "state": "NSW",
       "fields": [
         "notes",
-        "location"
+        "schedule"
+      ]
+    },
+    {
+      "id": "na:au:2786",
+      "fellowship": "NA",
+      "name": "Leederville Newcomers Meeting Sunday",
+      "format": "in_person",
+      "state": "WA",
+      "fields": [
+        "notes",
+        "schedule"
+      ]
+    },
+    {
+      "id": "na:au:3979",
+      "fellowship": "NA",
+      "name": "Sunday spiritual awakening",
+      "format": "in_person",
+      "state": "WA",
+      "fields": [
+        "name",
+        "schedule"
       ]
     }
   ],

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "country": "AU",
-  "generated_at": "2026-12-18T20:23:35.351841+00:00",
+  "generated_at": "2026-12-19T19:37:01.665253+00:00",
   "meeting_count": 2943,
   "by_fellowship": {
     "AA": 2192,
@@ -24,7 +24,7 @@
     "unknown": 1
   },
   "by_tag": {
-    "closed": 87,
+    "closed": 86,
     "first_nations": 12,
     "lgbtq": 68,
     "men": 77,
@@ -32,8 +32,8 @@
     "women": 162
   },
   "by_timezone_source": {
-    "source": 243,
-    "state": 2700
+    "source": 246,
+    "state": 2697
   },
   "with_coordinates": 2942,
   "with_online_url": 564,
