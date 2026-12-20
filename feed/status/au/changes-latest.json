@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0.0",
   "country": "AU",
-  "generated_at": "2026-12-19T19:37:01.665253+00:00",
-  "report_day": "2026-12-20",
+  "generated_at": "2026-12-20T19:51:23.282243+00:00",
+  "report_day": "2026-12-21",
   "previous_count": 2943,
   "current_count": 2943,
   "added_count": 0,
   "removed_count": 0,
-  "changed_count": 5,
+  "changed_count": 13,
   "broken_link_count": 1,
   "link_check": {
     "ok": 295,
@@ -20,29 +20,19 @@
   "removed": [],
   "changed": [
     {
-      "id": "aa:au:251847",
-      "fellowship": "AA",
-      "name": "Harmony Northcote Tuesday",
+      "id": "na:au:2315",
+      "fellowship": "NA",
+      "name": "Stanley at Francis",
       "format": "in_person",
-      "state": "VIC",
+      "state": "NSW",
       "fields": [
         "notes"
       ]
     },
     {
-      "id": "aa:au:269393",
-      "fellowship": "AA",
-      "name": "Geelong Chapter Six Saturday",
-      "format": "in_person",
-      "state": "VIC",
-      "fields": [
-        "tags"
-      ]
-    },
-    {
-      "id": "na:au:2395",
+      "id": "na:au:2318",
       "fellowship": "NA",
-      "name": "Annandale Thur - Spiritual Principle a Day",
+      "name": "Kings Cross Beginners: Steps 1, 2 & 3",
       "format": "in_person",
       "state": "NSW",
       "fields": [
@@ -51,25 +41,122 @@
       ]
     },
     {
-      "id": "na:au:2786",
+      "id": "na:au:2325",
       "fellowship": "NA",
-      "name": "Leederville Newcomers Meeting Sunday",
+      "name": "Randwick Fri STEPS",
       "format": "in_person",
-      "state": "WA",
+      "state": "NSW",
       "fields": [
         "notes",
         "schedule"
       ]
     },
     {
-      "id": "na:au:3979",
+      "id": "na:au:2329",
       "fellowship": "NA",
-      "name": "Sunday spiritual awakening",
+      "name": "Kings Cross Friday 7pm",
       "format": "in_person",
-      "state": "WA",
+      "state": "NSW",
       "fields": [
-        "name",
+        "notes"
+      ]
+    },
+    {
+      "id": "na:au:2330",
+      "fellowship": "NA",
+      "name": "Wentworthville Fri JUST FOR TODAY",
+      "format": "in_person",
+      "state": "NSW",
+      "fields": [
+        "notes",
         "schedule"
+      ]
+    },
+    {
+      "id": "na:au:2352",
+      "fellowship": "NA",
+      "name": "HEARTSTARTERS",
+      "format": "in_person",
+      "state": "NSW",
+      "fields": [
+        "notes",
+        "schedule"
+      ]
+    },
+    {
+      "id": "na:au:2355",
+      "fellowship": "NA",
+      "name": "Cliffhangers",
+      "format": "in_person",
+      "state": "NSW",
+      "fields": [
+        "notes",
+        "schedule"
+      ]
+    },
+    {
+      "id": "na:au:2380",
+      "fellowship": "NA",
+      "name": "Darlinghurst - Attitude of Gratitude",
+      "format": "in_person",
+      "state": "NSW",
+      "fields": [
+        "notes",
+        "schedule"
+      ]
+    },
+    {
+      "id": "na:au:2392",
+      "fellowship": "NA",
+      "name": "Double Bay Thu - Speaker",
+      "format": "in_person",
+      "state": "NSW",
+      "fields": [
+        "notes",
+        "schedule"
+      ]
+    },
+    {
+      "id": "na:au:2715",
+      "fellowship": "NA",
+      "name": "Rainbow Connection",
+      "format": "in_person",
+      "state": "NSW",
+      "fields": [
+        "notes",
+        "schedule"
+      ]
+    },
+    {
+      "id": "na:au:3769",
+      "fellowship": "NA",
+      "name": "Foster House Surry Hills Mens",
+      "format": "in_person",
+      "state": "NSW",
+      "fields": [
+        "notes",
+        "schedule"
+      ]
+    },
+    {
+      "id": "na:au:3885",
+      "fellowship": "NA",
+      "name": "Thursday Night Maroubra NA",
+      "format": "in_person",
+      "state": "NSW",
+      "fields": [
+        "notes",
+        "schedule"
+      ]
+    },
+    {
+      "id": "na:au:3955",
+      "fellowship": "NA",
+      "name": "Stanley at Francis",
+      "format": "in_person",
+      "state": "NSW",
+      "fields": [
+        "notes"
       ]
     }
   ],
