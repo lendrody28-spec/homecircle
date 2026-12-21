@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0.0",
   "country": "AU",
-  "generated_at": "2026-12-20T19:51:23.282243+00:00",
-  "report_day": "2026-12-21",
+  "generated_at": "2026-12-21T22:52:33.638115+00:00",
+  "report_day": "2026-12-22",
   "previous_count": 2943,
   "current_count": 2943,
   "added_count": 0,
   "removed_count": 0,
-  "changed_count": 13,
+  "changed_count": 9,
   "broken_link_count": 1,
   "link_check": {
     "ok": 295,
@@ -20,9 +20,19 @@
   "removed": [],
   "changed": [
     {
-      "id": "na:au:2315",
-      "fellowship": "NA",
-      "name": "Stanley at Francis",
+      "id": "aa:au:251690",
+      "fellowship": "AA",
+      "name": "Blackburn South Tuesday",
+      "format": "in_person",
+      "state": "VIC",
+      "fields": [
+        "notes"
+      ]
+    },
+    {
+      "id": "aa:au:252982",
+      "fellowship": "AA",
+      "name": "Woollahra Paddington Wednesday",
       "format": "in_person",
       "state": "NSW",
       "fields": [
@@ -30,31 +40,19 @@
       ]
     },
     {
-      "id": "na:au:2318",
-      "fellowship": "NA",
-      "name": "Kings Cross Beginners: Steps 1, 2 & 3",
+      "id": "aa:au:254382",
+      "fellowship": "AA",
+      "name": "Tamworth Recovery AA Friday",
       "format": "in_person",
       "state": "NSW",
       "fields": [
-        "notes",
-        "schedule"
+        "name"
       ]
     },
     {
-      "id": "na:au:2325",
-      "fellowship": "NA",
-      "name": "Randwick Fri STEPS",
-      "format": "in_person",
-      "state": "NSW",
-      "fields": [
-        "notes",
-        "schedule"
-      ]
-    },
-    {
-      "id": "na:au:2329",
-      "fellowship": "NA",
-      "name": "Kings Cross Friday 7pm",
+      "id": "aa:au:260521",
+      "fellowship": "AA",
+      "name": "Enfield \"A Loving God\" Friday",
       "format": "in_person",
       "state": "NSW",
       "fields": [
@@ -62,9 +60,19 @@
       ]
     },
     {
-      "id": "na:au:2330",
+      "id": "aa:au:269461",
+      "fellowship": "AA",
+      "name": "Tamworth Beginners Wednesday",
+      "format": "in_person",
+      "state": "NSW",
+      "fields": [
+        "schedule"
+      ]
+    },
+    {
+      "id": "na:au:2201",
       "fellowship": "NA",
-      "name": "Wentworthville Fri JUST FOR TODAY",
+      "name": "Lismore Friday Living Clean Meeting",
       "format": "in_person",
       "state": "NSW",
       "fields": [
@@ -73,57 +81,23 @@
       ]
     },
     {
-      "id": "na:au:2352",
+      "id": "na:au:2400",
       "fellowship": "NA",
-      "name": "HEARTSTARTERS",
+      "name": "Riverwood Thur ID/REC",
       "format": "in_person",
       "state": "NSW",
       "fields": [
-        "notes",
-        "schedule"
+        "notes"
       ]
     },
     {
-      "id": "na:au:2355",
+      "id": "na:au:2912",
       "fellowship": "NA",
-      "name": "Cliffhangers",
+      "name": "Wyoming Wednesday-Beginners Steps 1-12",
       "format": "in_person",
       "state": "NSW",
       "fields": [
-        "notes",
-        "schedule"
-      ]
-    },
-    {
-      "id": "na:au:2380",
-      "fellowship": "NA",
-      "name": "Darlinghurst - Attitude of Gratitude",
-      "format": "in_person",
-      "state": "NSW",
-      "fields": [
-        "notes",
-        "schedule"
-      ]
-    },
-    {
-      "id": "na:au:2392",
-      "fellowship": "NA",
-      "name": "Double Bay Thu - Speaker",
-      "format": "in_person",
-      "state": "NSW",
-      "fields": [
-        "notes",
-        "schedule"
-      ]
-    },
-    {
-      "id": "na:au:2715",
-      "fellowship": "NA",
-      "name": "Rainbow Connection",
-      "format": "in_person",
-      "state": "NSW",
-      "fields": [
-        "notes",
+        "name",
         "schedule"
       ]
     },
@@ -131,28 +105,6 @@
       "id": "na:au:3769",
       "fellowship": "NA",
       "name": "Foster House Surry Hills Mens",
-      "format": "in_person",
-      "state": "NSW",
-      "fields": [
-        "notes",
-        "schedule"
-      ]
-    },
-    {
-      "id": "na:au:3885",
-      "fellowship": "NA",
-      "name": "Thursday Night Maroubra NA",
-      "format": "in_person",
-      "state": "NSW",
-      "fields": [
-        "notes",
-        "schedule"
-      ]
-    },
-    {
-      "id": "na:au:3955",
-      "fellowship": "NA",
-      "name": "Stanley at Francis",
       "format": "in_person",
       "state": "NSW",
       "fields": [

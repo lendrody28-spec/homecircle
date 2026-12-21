@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "country": "AU",
-  "generated_at": "2026-12-20T19:51:23.282243+00:00",
+  "generated_at": "2026-12-21T22:52:33.638115+00:00",
   "meeting_count": 2943,
   "by_fellowship": {
     "AA": 2192,
@@ -32,8 +32,8 @@
     "women": 162
   },
   "by_timezone_source": {
-    "source": 256,
-    "state": 2687
+    "source": 257,
+    "state": 2686
   },
   "with_coordinates": 2942,
   "with_online_url": 564,
