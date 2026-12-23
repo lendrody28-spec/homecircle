@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0.0",
   "country": "AU",
-  "generated_at": "2026-12-22T21:16:25.445287+00:00",
-  "report_day": "2026-12-23",
-  "previous_count": 2943,
-  "current_count": 2944,
-  "added_count": 2,
-  "removed_count": 1,
-  "changed_count": 0,
+  "generated_at": "2026-12-23T21:08:37.225888+00:00",
+  "report_day": "2026-12-24",
+  "previous_count": 2944,
+  "current_count": 2942,
+  "added_count": 0,
+  "removed_count": 2,
+  "changed_count": 10,
   "broken_link_count": 1,
   "link_check": {
     "ok": 295,
@@ -16,32 +16,129 @@
     "skipped": false
   },
   "stale_sources": [],
-  "added": [
-    {
-      "id": "na:au:4049",
-      "fellowship": "NA",
-      "name": "Sunday Night Spiritual Awakening",
-      "format": "in_person",
-      "state": "WA"
-    },
-    {
-      "id": "na:au:4050",
-      "fellowship": "NA",
-      "name": "Subiaco Spiritual Awakenings",
-      "format": "in_person",
-      "state": "WA"
-    }
-  ],
+  "added": [],
   "removed": [
     {
-      "id": "na:au:3979",
-      "fellowship": "NA",
-      "name": "Sunday spiritual awakening",
+      "id": "aa:au:254600",
+      "fellowship": "AA",
+      "name": "Geelong Friday",
       "format": "in_person",
-      "state": "WA"
+      "state": "VIC"
+    },
+    {
+      "id": "aa:au:269376",
+      "fellowship": "AA",
+      "name": "Happy Destiny Kensington Steps Thursday",
+      "format": "in_person",
+      "state": "VIC"
     }
   ],
-  "changed": [],
+  "changed": [
+    {
+      "id": "aa:au:251621",
+      "fellowship": "AA",
+      "name": "Mount Druitt Tuesday",
+      "format": "online",
+      "state": "NSW",
+      "fields": [
+        "notes"
+      ]
+    },
+    {
+      "id": "aa:au:251690",
+      "fellowship": "AA",
+      "name": "Blackburn South Tuesday",
+      "format": "in_person",
+      "state": "VIC",
+      "fields": [
+        "notes"
+      ]
+    },
+    {
+      "id": "aa:au:253561",
+      "fellowship": "AA",
+      "name": "Paddington Shy Sharers Thursday",
+      "format": "in_person",
+      "state": "NSW",
+      "fields": [
+        "notes"
+      ]
+    },
+    {
+      "id": "aa:au:253881",
+      "fellowship": "AA",
+      "name": "Burwood Thursday",
+      "format": "in_person",
+      "state": "VIC",
+      "fields": [
+        "notes"
+      ]
+    },
+    {
+      "id": "aa:au:254064",
+      "fellowship": "AA",
+      "name": "Manly Friday Lunchtime",
+      "format": "in_person",
+      "state": "NSW",
+      "fields": [
+        "notes"
+      ]
+    },
+    {
+      "id": "aa:au:254292",
+      "fellowship": "AA",
+      "name": "Apollo Bay Friday",
+      "format": "in_person",
+      "state": "VIC",
+      "fields": [
+        "notes"
+      ]
+    },
+    {
+      "id": "aa:au:254624",
+      "fellowship": "AA",
+      "name": "Two Way Prayer and Meditation Saturday",
+      "format": "online",
+      "state": "NSW",
+      "fields": [
+        "name",
+        "notes",
+        "online"
+      ]
+    },
+    {
+      "id": "aa:au:271408",
+      "fellowship": "AA",
+      "name": "Leederville West LGBTIQA+allies in recovery Monday",
+      "format": "in_person",
+      "state": "WA",
+      "fields": [
+        "notes"
+      ]
+    },
+    {
+      "id": "na:au:2324",
+      "fellowship": "NA",
+      "name": "North Sydney Fri JFT",
+      "format": "in_person",
+      "state": "NSW",
+      "fields": [
+        "notes"
+      ]
+    },
+    {
+      "id": "na:au:2368",
+      "fellowship": "NA",
+      "name": "Manly Sunday Steps - LOCATION CHANGE 27/12/26",
+      "format": "in_person",
+      "state": "NSW",
+      "fields": [
+        "name",
+        "notes",
+        "schedule"
+      ]
+    }
+  ],
   "broken_links": [
     {
       "id": "na:au:2510",
