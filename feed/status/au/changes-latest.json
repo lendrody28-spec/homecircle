@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0.0",
   "country": "AU",
-  "generated_at": "2026-12-24T21:08:31.760211+00:00",
-  "report_day": "2026-12-25",
+  "generated_at": "2026-12-25T21:10:55.036808+00:00",
+  "report_day": "2026-12-26",
   "previous_count": 2942,
   "current_count": 2942,
   "added_count": 0,
   "removed_count": 0,
-  "changed_count": 2,
+  "changed_count": 0,
   "broken_link_count": 1,
   "link_check": {
     "ok": 295,
@@ -18,28 +18,7 @@
   "stale_sources": [],
   "added": [],
   "removed": [],
-  "changed": [
-    {
-      "id": "aa:au:253539",
-      "fellowship": "AA",
-      "name": "Northern Mens Carlton Thursday",
-      "format": "in_person",
-      "state": "VIC",
-      "fields": [
-        "notes"
-      ]
-    },
-    {
-      "id": "na:au:2786",
-      "fellowship": "NA",
-      "name": "Leederville Newcomers Meeting Sunday",
-      "format": "in_person",
-      "state": "WA",
-      "fields": [
-        "notes"
-      ]
-    }
-  ],
+  "changed": [],
   "broken_links": [
     {
       "id": "na:au:2510",
