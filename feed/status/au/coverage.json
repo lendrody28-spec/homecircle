@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0.0",
   "country": "AU",
-  "generated_at": "2026-12-25T21:10:55.036808+00:00",
-  "meeting_count": 2942,
+  "generated_at": "2026-12-26T19:58:40.003055+00:00",
+  "meeting_count": 2943,
   "by_fellowship": {
-    "AA": 2190,
+    "AA": 2191,
     "NA": 752
   },
   "by_format": {
     "hybrid": 134,
-    "in_person": 2359,
+    "in_person": 2360,
     "online": 449
   },
   "by_state": {
@@ -19,7 +19,7 @@
     "QLD": 623,
     "SA": 147,
     "TAS": 52,
-    "VIC": 653,
+    "VIC": 654,
     "WA": 246,
     "unknown": 1
   },
@@ -27,15 +27,15 @@
     "closed": 86,
     "first_nations": 12,
     "lgbtq": 68,
-    "men": 77,
-    "open": 1062,
+    "men": 78,
+    "open": 1063,
     "women": 162
   },
   "by_timezone_source": {
-    "source": 259,
+    "source": 260,
     "state": 2683
   },
-  "with_coordinates": 2941,
+  "with_coordinates": 2942,
   "with_online_url": 564,
   "with_online_phone": 217,
   "withheld": {
@@ -63,8 +63,8 @@
       "id": "aa-au-tsml",
       "name": "AA Australia Meeting Guide feed",
       "status": "ok",
-      "fetched": 2254,
-      "kept": 2190,
+      "fetched": 2255,
+      "kept": 2191,
       "withheld": {
         "inactive": 55,
         "temporarily_closed": 9,
