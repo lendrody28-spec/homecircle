@@ -1,20 +1,20 @@
 {
   "schema_version": "1.0.0",
   "country": "AU",
-  "generated_at": "2026-12-29T00:31:43.491666+00:00",
-  "meeting_count": 2943,
+  "generated_at": "2026-12-29T22:03:56.955644+00:00",
+  "meeting_count": 2944,
   "by_fellowship": {
-    "AA": 2190,
+    "AA": 2191,
     "NA": 753
   },
   "by_format": {
     "hybrid": 134,
-    "in_person": 2359,
+    "in_person": 2360,
     "online": 450
   },
   "by_state": {
-    "ACT": 61,
-    "NSW": 1132,
+    "ACT": 60,
+    "NSW": 1134,
     "NT": 26,
     "QLD": 623,
     "SA": 147,
@@ -33,9 +33,9 @@
   },
   "by_timezone_source": {
     "source": 261,
-    "state": 2682
+    "state": 2683
   },
-  "with_coordinates": 2942,
+  "with_coordinates": 2943,
   "with_online_url": 565,
   "with_online_phone": 217,
   "withheld": {
@@ -63,8 +63,8 @@
       "id": "aa-au-tsml",
       "name": "AA Australia Meeting Guide feed",
       "status": "ok",
-      "fetched": 2255,
-      "kept": 2190,
+      "fetched": 2256,
+      "kept": 2191,
       "withheld": {
         "inactive": 56,
         "temporarily_closed": 9,

@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0.0",
   "country": "AU",
-  "generated_at": "2026-12-29T00:31:43.491666+00:00",
-  "report_day": "2026-12-29",
-  "previous_count": 2944,
-  "current_count": 2943,
-  "added_count": 0,
+  "generated_at": "2026-12-29T22:03:56.955644+00:00",
+  "report_day": "2026-12-30",
+  "previous_count": 2943,
+  "current_count": 2944,
+  "added_count": 2,
   "removed_count": 1,
-  "changed_count": 3,
+  "changed_count": 4,
   "broken_link_count": 1,
   "link_check": {
     "ok": 295,
@@ -16,46 +16,72 @@
     "skipped": false
   },
   "stale_sources": [],
-  "added": [],
-  "removed": [
+  "added": [
     {
-      "id": "aa:au:271812",
+      "id": "aa:au:272279",
       "fellowship": "AA",
-      "name": "Back to Basics Saturday",
+      "name": "GOULBURN Thursday",
+      "format": "in_person",
+      "state": "NSW"
+    },
+    {
+      "id": "aa:au:272280",
+      "fellowship": "AA",
+      "name": "Kenmore Tuesday Evening",
       "format": "in_person",
       "state": "NSW"
     }
   ],
+  "removed": [
+    {
+      "id": "aa:au:260454",
+      "fellowship": "AA",
+      "name": "Sunday Sunset",
+      "format": "in_person",
+      "state": "ACT"
+    }
+  ],
   "changed": [
     {
-      "id": "aa:au:253571",
+      "id": "aa:au:251161",
       "fellowship": "AA",
-      "name": "Geelong Womens Thursday",
-      "format": "in_person",
-      "state": "VIC",
-      "fields": [
-        "location"
-      ]
-    },
-    {
-      "id": "aa:au:253994",
-      "fellowship": "AA",
-      "name": "North Perth Vincent St Early Recovery Friday",
-      "format": "in_person",
-      "state": "WA",
-      "fields": [
-        "notes"
-      ]
-    },
-    {
-      "id": "aa:au:255865",
-      "fellowship": "AA",
-      "name": "Guildford Steps and Traditions Sunday",
+      "name": "Bunbury Steps Monday",
       "format": "in_person",
       "state": "WA",
       "fields": [
         "tags",
+        "notes"
+      ]
+    },
+    {
+      "id": "aa:au:252332",
+      "fellowship": "AA",
+      "name": "Boronia Road to Recovery Tuesday",
+      "format": "in_person",
+      "state": "VIC",
+      "fields": [
         "schedule"
+      ]
+    },
+    {
+      "id": "aa:au:254709",
+      "fellowship": "AA",
+      "name": "South Golden Beach Saturday - 1 Hour",
+      "format": "in_person",
+      "state": "NSW",
+      "fields": [
+        "name",
+        "notes"
+      ]
+    },
+    {
+      "id": "aa:au:254923",
+      "fellowship": "AA",
+      "name": "Hunters Hill Clinic of Calm Saturday",
+      "format": "in_person",
+      "state": "NSW",
+      "fields": [
+        "name"
       ]
     }
   ],
