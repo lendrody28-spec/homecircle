@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0.0",
   "country": "AU",
-  "generated_at": "2026-12-27T20:27:51.606160+00:00",
-  "report_day": "2026-12-28",
-  "previous_count": 2943,
-  "current_count": 2944,
-  "added_count": 1,
-  "removed_count": 0,
-  "changed_count": 14,
+  "generated_at": "2026-12-29T00:31:43.491666+00:00",
+  "report_day": "2026-12-29",
+  "previous_count": 2944,
+  "current_count": 2943,
+  "added_count": 0,
+  "removed_count": 1,
+  "changed_count": 3,
   "broken_link_count": 1,
   "link_check": {
     "ok": 295,
@@ -16,157 +16,45 @@
     "skipped": false
   },
   "stale_sources": [],
-  "added": [
-    {
-      "id": "na:au:4051",
-      "fellowship": "NA",
-      "name": "Midnight Blues Line by Line Study Meeting",
-      "format": "online",
-      "state": "VIC"
-    }
-  ],
-  "removed": [],
-  "changed": [
-    {
-      "id": "aa:au:253539",
-      "fellowship": "AA",
-      "name": "Northern Mens Carlton Thursday",
-      "format": "in_person",
-      "state": "VIC",
-      "fields": [
-        "notes"
-      ]
-    },
-    {
-      "id": "aa:au:253778",
-      "fellowship": "AA",
-      "name": "Glenbrook Thursday",
-      "format": "in_person",
-      "state": "NSW",
-      "fields": [
-        "notes"
-      ]
-    },
-    {
-      "id": "aa:au:253881",
-      "fellowship": "AA",
-      "name": "Burwood Thursday",
-      "format": "in_person",
-      "state": "VIC",
-      "fields": [
-        "notes"
-      ]
-    },
-    {
-      "id": "aa:au:253974",
-      "fellowship": "AA",
-      "name": "Bundoora Friday",
-      "format": "in_person",
-      "state": "VIC",
-      "fields": [
-        "notes"
-      ]
-    },
-    {
-      "id": "aa:au:254064",
-      "fellowship": "AA",
-      "name": "Manly Friday Lunchtime",
-      "format": "in_person",
-      "state": "NSW",
-      "fields": [
-        "notes"
-      ]
-    },
-    {
-      "id": "aa:au:254123",
-      "fellowship": "AA",
-      "name": "Forest Hill Friday",
-      "format": "in_person",
-      "state": "VIC",
-      "fields": [
-        "notes"
-      ]
-    },
-    {
-      "id": "aa:au:255177",
-      "fellowship": "AA",
-      "name": "Roleystone Recovery Saturday",
-      "format": "in_person",
-      "state": "WA",
-      "fields": [
-        "tags",
-        "notes",
-        "location"
-      ]
-    },
-    {
-      "id": "aa:au:259874",
-      "fellowship": "AA",
-      "name": "Belmont Big Book Study Thursday",
-      "format": "in_person",
-      "state": "NSW",
-      "fields": [
-        "notes"
-      ]
-    },
-    {
-      "id": "aa:au:260521",
-      "fellowship": "AA",
-      "name": "Enfield \"A Loving God\" Friday",
-      "format": "in_person",
-      "state": "NSW",
-      "fields": [
-        "notes"
-      ]
-    },
-    {
-      "id": "aa:au:263599",
-      "fellowship": "AA",
-      "name": "Friday Thomastown",
-      "format": "in_person",
-      "state": "VIC",
-      "fields": [
-        "notes"
-      ]
-    },
-    {
-      "id": "aa:au:268427",
-      "fellowship": "AA",
-      "name": "St Ives AA Sunrise Friday",
-      "format": "in_person",
-      "state": "NSW",
-      "fields": [
-        "notes"
-      ]
-    },
-    {
-      "id": "aa:au:268926",
-      "fellowship": "AA",
-      "name": "Frankston Friday Afternoon",
-      "format": "in_person",
-      "state": "VIC",
-      "fields": [
-        "notes"
-      ]
-    },
+  "added": [],
+  "removed": [
     {
       "id": "aa:au:271812",
       "fellowship": "AA",
       "name": "Back to Basics Saturday",
       "format": "in_person",
-      "state": "NSW",
+      "state": "NSW"
+    }
+  ],
+  "changed": [
+    {
+      "id": "aa:au:253571",
+      "fellowship": "AA",
+      "name": "Geelong Womens Thursday",
+      "format": "in_person",
+      "state": "VIC",
+      "fields": [
+        "location"
+      ]
+    },
+    {
+      "id": "aa:au:253994",
+      "fellowship": "AA",
+      "name": "North Perth Vincent St Early Recovery Friday",
+      "format": "in_person",
+      "state": "WA",
       "fields": [
         "notes"
       ]
     },
     {
-      "id": "aa:au:272263",
+      "id": "aa:au:255865",
       "fellowship": "AA",
-      "name": "Richmond Mens AA Tuesday",
+      "name": "Guildford Steps and Traditions Sunday",
       "format": "in_person",
-      "state": "VIC",
+      "state": "WA",
       "fields": [
-        "name",
+        "tags",
         "schedule"
       ]
     }
