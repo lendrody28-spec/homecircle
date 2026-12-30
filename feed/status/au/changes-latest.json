@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0.0",
   "country": "AU",
-  "generated_at": "2026-12-29T22:03:56.955644+00:00",
-  "report_day": "2026-12-30",
-  "previous_count": 2943,
-  "current_count": 2944,
-  "added_count": 2,
+  "generated_at": "2026-12-30T23:41:23.683590+00:00",
+  "report_day": "2026-12-31",
+  "previous_count": 2944,
+  "current_count": 2943,
+  "added_count": 0,
   "removed_count": 1,
-  "changed_count": 4,
+  "changed_count": 10,
   "broken_link_count": 1,
   "link_check": {
     "ok": 295,
@@ -16,72 +16,120 @@
     "skipped": false
   },
   "stale_sources": [],
-  "added": [
+  "added": [],
+  "removed": [
+    {
+      "id": "na:au:4045",
+      "fellowship": "NA",
+      "name": "NA Meeting",
+      "format": "online",
+      "state": "NSW"
+    }
+  ],
+  "changed": [
+    {
+      "id": "aa:au:251690",
+      "fellowship": "AA",
+      "name": "Blackburn South Tuesday",
+      "format": "in_person",
+      "state": "VIC",
+      "fields": [
+        "notes"
+      ]
+    },
+    {
+      "id": "aa:au:252062",
+      "fellowship": "AA",
+      "name": "Ashfield Tuesday",
+      "format": "in_person",
+      "state": "NSW",
+      "fields": [
+        "notes"
+      ]
+    },
+    {
+      "id": "aa:au:252173",
+      "fellowship": "AA",
+      "name": "Bundoora Tuesday",
+      "format": "in_person",
+      "state": "VIC",
+      "fields": [
+        "notes"
+      ]
+    },
+    {
+      "id": "aa:au:253974",
+      "fellowship": "AA",
+      "name": "Bundoora Friday",
+      "format": "in_person",
+      "state": "VIC",
+      "fields": [
+        "notes"
+      ]
+    },
+    {
+      "id": "aa:au:265396",
+      "fellowship": "AA",
+      "name": "Lismore Womens Tuesday",
+      "format": "in_person",
+      "state": "NSW",
+      "fields": [
+        "notes"
+      ]
+    },
+    {
+      "id": "aa:au:271135",
+      "fellowship": "AA",
+      "name": "Carlisle Women's Wednesday",
+      "format": "in_person",
+      "state": "WA",
+      "fields": [
+        "name",
+        "notes",
+        "schedule"
+      ]
+    },
     {
       "id": "aa:au:272279",
       "fellowship": "AA",
       "name": "GOULBURN Thursday",
       "format": "in_person",
-      "state": "NSW"
-    },
-    {
-      "id": "aa:au:272280",
-      "fellowship": "AA",
-      "name": "Kenmore Tuesday Evening",
-      "format": "in_person",
-      "state": "NSW"
-    }
-  ],
-  "removed": [
-    {
-      "id": "aa:au:260454",
-      "fellowship": "AA",
-      "name": "Sunday Sunset",
-      "format": "in_person",
-      "state": "ACT"
-    }
-  ],
-  "changed": [
-    {
-      "id": "aa:au:251161",
-      "fellowship": "AA",
-      "name": "Bunbury Steps Monday",
-      "format": "in_person",
-      "state": "WA",
+      "state": "NSW",
       "fields": [
-        "tags",
         "notes"
       ]
     },
     {
-      "id": "aa:au:252332",
-      "fellowship": "AA",
-      "name": "Boronia Road to Recovery Tuesday",
+      "id": "na:au:2318",
+      "fellowship": "NA",
+      "name": "Kings Cross Beginners: Steps 1, 2 & 3",
       "format": "in_person",
-      "state": "VIC",
+      "state": "NSW",
       "fields": [
-        "schedule"
+        "notes"
       ]
     },
     {
-      "id": "aa:au:254709",
-      "fellowship": "AA",
-      "name": "South Golden Beach Saturday - 1 Hour",
+      "id": "na:au:3647",
+      "fellowship": "NA",
+      "name": "Darlinghurst Monday ID Meeting",
       "format": "in_person",
       "state": "NSW",
       "fields": [
         "name",
-        "notes"
+        "notes",
+        "schedule",
+        "location"
       ]
     },
     {
-      "id": "aa:au:254923",
-      "fellowship": "AA",
-      "name": "Hunters Hill Clinic of Calm Saturday",
+      "id": "na:au:3749",
+      "fellowship": "NA",
+      "name": "Surrender City",
       "format": "in_person",
-      "state": "NSW",
+      "state": "VIC",
       "fields": [
-        "name"
+        "notes"
       ]
     }
   ],
