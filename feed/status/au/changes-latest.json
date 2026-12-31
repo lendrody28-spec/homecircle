@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0.0",
   "country": "AU",
-  "generated_at": "2026-12-30T23:41:23.683590+00:00",
-  "report_day": "2026-12-31",
-  "previous_count": 2944,
+  "generated_at": "2026-12-31T21:45:19.498420+00:00",
+  "report_day": "2027-01-01",
+  "previous_count": 2943,
   "current_count": 2943,
   "added_count": 0,
-  "removed_count": 1,
-  "changed_count": 10,
+  "removed_count": 0,
+  "changed_count": 4,
   "broken_link_count": 1,
   "link_check": {
     "ok": 295,
@@ -17,30 +17,12 @@
   },
   "stale_sources": [],
   "added": [],
-  "removed": [
-    {
-      "id": "na:au:4045",
-      "fellowship": "NA",
-      "name": "NA Meeting",
-      "format": "online",
-      "state": "NSW"
-    }
-  ],
+  "removed": [],
   "changed": [
     {
-      "id": "aa:au:251690",
+      "id": "aa:au:252862",
       "fellowship": "AA",
-      "name": "Blackburn South Tuesday",
-      "format": "in_person",
-      "state": "VIC",
-      "fields": [
-        "notes"
-      ]
-    },
-    {
-      "id": "aa:au:252062",
-      "fellowship": "AA",
-      "name": "Ashfield Tuesday",
+      "name": "Hornsby Steps and Traditions Wednesday",
       "format": "in_person",
       "state": "NSW",
       "fields": [
@@ -48,86 +30,33 @@
       ]
     },
     {
-      "id": "aa:au:252173",
+      "id": "aa:au:253910",
       "fellowship": "AA",
-      "name": "Bundoora Tuesday",
-      "format": "in_person",
-      "state": "VIC",
-      "fields": [
-        "notes"
-      ]
-    },
-    {
-      "id": "aa:au:253974",
-      "fellowship": "AA",
-      "name": "Bundoora Friday",
-      "format": "in_person",
-      "state": "VIC",
-      "fields": [
-        "notes"
-      ]
-    },
-    {
-      "id": "aa:au:265396",
-      "fellowship": "AA",
-      "name": "Lismore Womens Tuesday",
-      "format": "in_person",
-      "state": "NSW",
-      "fields": [
-        "notes"
-      ]
-    },
-    {
-      "id": "aa:au:271135",
-      "fellowship": "AA",
-      "name": "Carlisle Women's Wednesday",
+      "name": "Warwick/Greenwood Spiritual Concept Thursday",
       "format": "in_person",
       "state": "WA",
       "fields": [
         "name",
-        "notes",
         "schedule"
       ]
     },
     {
-      "id": "aa:au:272279",
+      "id": "aa:au:254870",
       "fellowship": "AA",
-      "name": "GOULBURN Thursday",
+      "name": "Warwick/Greenwood Topics Saturday",
       "format": "in_person",
-      "state": "NSW",
-      "fields": [
-        "notes"
-      ]
-    },
-    {
-      "id": "na:au:2318",
-      "fellowship": "NA",
-      "name": "Kings Cross Beginners: Steps 1, 2 & 3",
-      "format": "in_person",
-      "state": "NSW",
-      "fields": [
-        "notes"
-      ]
-    },
-    {
-      "id": "na:au:3647",
-      "fellowship": "NA",
-      "name": "Darlinghurst Monday ID Meeting",
-      "format": "in_person",
-      "state": "NSW",
+      "state": "WA",
       "fields": [
         "name",
-        "notes",
-        "schedule",
-        "location"
+        "schedule"
       ]
     },
     {
-      "id": "na:au:3749",
-      "fellowship": "NA",
-      "name": "Surrender City",
+      "id": "aa:au:271758",
+      "fellowship": "AA",
+      "name": "Narrabeen Women’s Thursday",
       "format": "in_person",
-      "state": "VIC",
+      "state": "NSW",
       "fields": [
         "notes"
       ]
