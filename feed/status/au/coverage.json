@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "country": "AU",
-  "generated_at": "2026-12-31T21:45:19.498420+00:00",
+  "generated_at": "2027-01-01T22:00:36.566690+00:00",
   "meeting_count": 2943,
   "by_fellowship": {
     "AA": 2191,
@@ -41,23 +41,17 @@
   "withheld": {
     "inactive": 56,
     "invalid": 0,
-    "outside_country": 0,
-    "temporarily_closed": 9,
-    "unpublished": 0
+    "temporarily_closed": 9
   },
   "sources": [
     {
       "id": "na-au-bmlt",
       "name": "NA Australia BMLT",
-      "status": "ok",
-      "fetched": 752,
-      "kept": 752,
-      "withheld": {
-        "unpublished": 0,
-        "outside_country": 0,
-        "invalid": 0
-      },
-      "error": null
+      "status": "error",
+      "fetched": 0,
+      "kept": 0,
+      "withheld": {},
+      "error": "Could not read robots.txt for https://www.na.org.au: Could not reach https://www.na.org.au/robots.txt: [Errno 101] Network is unreachable"
     },
     {
       "id": "aa-au-tsml",

@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0.0",
   "country": "AU",
-  "generated_at": "2026-12-31T21:45:19.498420+00:00",
-  "report_day": "2027-01-01",
+  "generated_at": "2027-01-01T22:00:36.566690+00:00",
+  "report_day": "2027-01-02",
   "previous_count": 2943,
   "current_count": 2943,
   "added_count": 0,
   "removed_count": 0,
-  "changed_count": 4,
+  "changed_count": 6,
   "broken_link_count": 1,
   "link_check": {
     "ok": 295,
@@ -15,14 +15,26 @@
     "blocked_by_host": 22,
     "skipped": false
   },
-  "stale_sources": [],
+  "stale_sources": [
+    "na-au-bmlt"
+  ],
   "added": [],
   "removed": [],
   "changed": [
     {
-      "id": "aa:au:252862",
+      "id": "aa:au:252108",
       "fellowship": "AA",
-      "name": "Hornsby Steps and Traditions Wednesday",
+      "name": "Northern Beaches Men's Discussion Tuesday",
+      "format": "hybrid",
+      "state": "NSW",
+      "fields": [
+        "notes"
+      ]
+    },
+    {
+      "id": "aa:au:252982",
+      "fellowship": "AA",
+      "name": "Woollahra Paddington Wednesday",
       "format": "in_person",
       "state": "NSW",
       "fields": [
@@ -30,33 +42,41 @@
       ]
     },
     {
-      "id": "aa:au:253910",
+      "id": "aa:au:253038",
       "fellowship": "AA",
-      "name": "Warwick/Greenwood Spiritual Concept Thursday",
-      "format": "in_person",
-      "state": "WA",
-      "fields": [
-        "name",
-        "schedule"
-      ]
-    },
-    {
-      "id": "aa:au:254870",
-      "fellowship": "AA",
-      "name": "Warwick/Greenwood Topics Saturday",
-      "format": "in_person",
-      "state": "WA",
-      "fields": [
-        "name",
-        "schedule"
-      ]
-    },
-    {
-      "id": "aa:au:271758",
-      "fellowship": "AA",
-      "name": "Narrabeen Women’s Thursday",
+      "name": "Ashfield 'Similarities, Not the Differences' Thursday",
       "format": "in_person",
       "state": "NSW",
+      "fields": [
+        "notes"
+      ]
+    },
+    {
+      "id": "aa:au:263972",
+      "fellowship": "AA",
+      "name": "Thornbury Big Book Monday",
+      "format": "in_person",
+      "state": "VIC",
+      "fields": [
+        "location"
+      ]
+    },
+    {
+      "id": "aa:au:272083",
+      "fellowship": "AA",
+      "name": "Our Primary Purpose South Melbourne Thursday",
+      "format": "in_person",
+      "state": "VIC",
+      "fields": [
+        "notes"
+      ]
+    },
+    {
+      "id": "aa:au:272205",
+      "fellowship": "AA",
+      "name": "Pakenham Discussion Thursday",
+      "format": "in_person",
+      "state": "VIC",
       "fields": [
         "notes"
       ]
